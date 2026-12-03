@@ -93,6 +93,22 @@ def numeros_en_texto(texto: str) -> set[float]:
     return encontrados
 
 
+# Números escritos en palabras (el modelo a veces escribe "seis meses" o "una unidad")
+_PALABRAS = {
+    "un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+    "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciséis": 16,
+    "diecisiete": 17, "dieciocho": 18, "diecinueve": 19, "veinte": 20, "treinta": 30, "cuarenta": 40,
+    "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100,
+    "doscientos": 200, "trescientos": 300, "quinientos": 500, "mil": 1000, "media": 0.5, "medio": 0.5,
+    "doble": 2, "triple": 3, "docena": 12, "mitad": 0.5, "tercio": 1 / 3, "cuarto": 0.25,
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "ten": 10, "twelve": 12, "hundred": 100,
+}
+
+
+def numeros_en_palabras(texto: str) -> set[float]:
+    return {float(_PALABRAS[w]) for w in re.findall(r"[a-záéíóúñ]+", texto.lower()) if w in _PALABRAS}
+
+
 def aparece_en_texto(valor: float, texto: str) -> bool:
-    nums = numeros_en_texto(texto)
+    nums = numeros_en_texto(texto) | numeros_en_palabras(texto)
     return any(math.isclose(valor, n, rel_tol=1e-6, abs_tol=1e-6) for n in nums)

@@ -128,6 +128,8 @@ flowchart LR
 
 | Doble planteamiento | Falso rechazo: el Validador se equivocó en un problema de varios pasos (porcentaje sobre un total con descuento) mientras el Generador tenía razón; además el contexto mostraba nombres de variables y un distractor era un dato del enunciado | Hasta **2 planteamientos** del Validador (el 2.º con temperatura 0,5): se aprueba si alguno coincide. Generador limitado a problemas de 2–3 operaciones; reglas que rechazan distractores iguales a un dato y nombres de variables en el texto. Riesgo aceptado: que el 2.º intento coincida con un error común; se mide en la evaluación |
 
+| Reglas de cálculo | Generación del banco (24 intentos registrados): Razonamiento Cuantitativo aprobó 3/6 y los demás módulos 23/23. Casi todos los descartes de Razonamiento Cuantitativo vinieron de reglas automáticas demasiado estrictas, no del Validador: redondeo que igualaba opciones (6,25 y 6,67 → "6"), datos escritos en palabras ("seis meses") y distractores iguales a un dato | Más decimales automáticamente si el redondeo junta opciones; reconocimiento de números en palabras; se permite un distractor igual a un dato (error típico real) y se compara con el valor sin redondear |
+
 Tiempos observados (GTX 1650): generación 38–99 s, validación 9–25 s; una pregunta aprobada toma entre 1 y 5 minutos según los reintentos → se justifica el banco de preguntas pregeneradas.
 
 ## 7. Guardrails

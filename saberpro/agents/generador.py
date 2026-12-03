@@ -196,11 +196,18 @@ class Generador:
         if problemas:
             raise PreguntaInvalida(problemas)
 
-        textos = [formatear(v, q.unidad, q.decimales) for v in valores]
-        datos_texto = {formatear(v, q.unidad, q.decimales) for v in variables.values()}
-        triviales = [t for t in textos[1:] if t in datos_texto]
-        if triviales:
-            raise PreguntaInvalida([f"El distractor {triviales[0]} es igual a un dato del enunciado: usa un error de cálculo creíble."])
+        # Si el redondeo junta opciones distintas (6,25 y 6,67 -> "6"), se agregan decimales antes de rechazar
+        decimales = max(0, min(int(q.decimales), 4))
+        textos = [formatear(v, q.unidad, decimales) for v in valores]
+        while len(set(textos)) < 4 and decimales < 3 and len({round(v, 6) for v in valores}) == 4:
+            decimales += 1
+            textos = [formatear(v, q.unidad, decimales) for v in valores]
+        # comparar valores reales (no redondeados): 6,25 no es "igual" al dato 6
+        triviales = [t for v, t in zip(valores[1:], textos[1:])
+                     if any(abs(v - d) <= 1e-9 * max(1.0, abs(d)) for d in variables.values())]
+        if len(triviales) > 1:   # uno puede ser un error típico ("quedarse con el dato"); dos es pobre
+            raise PreguntaInvalida([f"Los distractores {', '.join(triviales)} son iguales a datos del enunciado: "
+                                    "usa errores de cálculo creíbles."])
         if re.search(r"\b[a-z]+_[a-z0-9_]+\b", q.contexto):
             raise PreguntaInvalida(["El contexto muestra nombres de variables (con guion bajo); redáctalo en lenguaje natural."])
         if len(set(textos)) < 4:
@@ -224,5 +231,6 @@ class Generador:
             modulo=modulo, competencia=competencia, dificultad=dificultad, fuentes=citas(teoria),
             calculo={"variables": variables, "formula_correcta": q.formula_correcta,
                      "distractores": [d.model_dump() for d in q.distractores], "unidad": q.unidad,
+                     "decimales": decimales,
                      "valores": dict(zip(["correcta", "d1", "d2", "d3"], valores))},
         )
