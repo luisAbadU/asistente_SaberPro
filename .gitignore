@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
+# Los PDF del ICFES no se publican en el repositorio (solo uso académico)
+corpus/

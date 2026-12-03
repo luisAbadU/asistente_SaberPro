@@ -1,0 +1,121 @@
+# Asistente Saber Pro con IA (RAG + agentes)
+
+Prototipo de asistente virtual que apoya la preparación de las pruebas **Saber Pro**:
+genera preguntas tipo Saber Pro ancladas a los documentos oficiales del ICFES (RAG),
+las califica y explica los errores, y arma simulacros cronometrados.
+Todo corre **localmente** con modelos abiertos vía [Ollama](https://ollama.com).
+
+Proyecto final – Sistemas Inteligentes Computacionales 2026-2 (Opción 11).
+
+---
+
+## Requisitos
+
+| Componente | Versión / nota |
+|---|---|
+| Sistema operativo | Windows 10/11 (también Linux/macOS) |
+| Python | 3.11 a 3.13 |
+| Ollama | última versión |
+| GPU (opcional) | NVIDIA con 4 GB+ de VRAM y driver 550+. Sin GPU funciona, pero más lento |
+| RAM | 16 GB recomendados |
+
+## Instalación (Windows / PowerShell)
+
+```powershell
+# 1. Entrar a la carpeta del proyecto
+cd asistente_saberpro
+
+# 2. Crear y activar un entorno virtual
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+#   Si PowerShell bloquea el script:
+#   Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+# 3. Instalar dependencias
+pip install -r requirements.txt
+
+# 4. Configuración
+copy .env.example .env
+
+# 5. Descargar los modelos
+ollama pull qwen3.5:4b
+ollama pull bge-m3
+
+# 6. Verificar que todo responde
+python -m scripts.verificar_entorno
+```
+
+## Corpus (documentos del ICFES)
+
+Los documentos van en la carpeta `corpus/` **al lado** de `asistente_saberpro/`
+(se puede cambiar con `CORPUS_DIR` en `.env`):
+
+```
+proyecto_final/
+├── asistente_saberpro/      <- este proyecto
+└── corpus/
+    ├── genericos/           guía de orientación + marcos de referencia de los 5 módulos genéricos
+    ├── especificos/         guías de módulos específicos (p. ej. Diseño de Software)
+    └── ejemplos/            cuadernillos de preguntas liberadas con su clave
+```
+
+Fuente: Instituto Colombiano para la Evaluación de la Educación (Icfes), www.icfes.gov.co.
+Uso exclusivamente académico; los PDF no se incluyen en el repositorio público.
+
+## Uso
+
+```powershell
+# Indexar el corpus en la base vectorial (ChromaDB)
+python -m scripts.indexar_corpus            # agrega/actualiza
+python -m scripts.indexar_corpus --reset    # borra y vuelve a indexar
+python -m scripts.indexar_corpus --dry-run  # solo muestra los fragmentos
+
+# Probar los agentes
+python -m scripts.probar_agentes generar --modulo lectura_critica
+python -m scripts.probar_agentes generar --modulo razonamiento_cuantitativo --dificultad alta --guardar
+python -m scripts.probar_agentes orientar "¿cuánto dura el examen?"
+
+# Probar la búsqueda semántica
+python -m scripts.buscar "¿cuántas preguntas tiene el módulo de lectura crítica?"
+python -m scripts.buscar "textos discontinuos" --modulo lectura_critica -k 3
+```
+
+## Parámetros (`.env`)
+
+| Variable | Por defecto | Descripción |
+|---|---|---|
+| `OLLAMA_HOST` | `http://localhost:11434` | Servidor de modelos (portátil o servidor remoto) |
+| `LLM_MODEL` | `qwen3.5:4b` | Modelo de lenguaje |
+| `EMBED_MODEL` | `bge-m3` | Modelo de embeddings (multilingüe) |
+| `EMBED_DEVICE` | `cpu` | `cpu` deja la GPU libre para el LLM (GPU de 4 GB); `gpu` en equipos con más VRAM |
+| `TEMPERATURE` | `0.7` | Creatividad del modelo |
+| `NUM_CTX` | `4096` | Tamaño de contexto |
+| `TOP_K` | `4` | Fragmentos recuperados por consulta |
+| `CHUNK_SIZE` / `CHUNK_OVERLAP` | `1000` / `150` | Tamaño y solapamiento de fragmentos (caracteres) |
+
+Si se cambia `EMBED_MODEL`, hay que reindexar con `--reset`.
+
+## Estructura del código
+
+```
+asistente_saberpro/
+├── saberpro/
+│   ├── config.py          parámetros (lee .env)
+│   ├── catalogo.py        módulos y competencias oficiales (Icfes 2026-2)
+│   ├── schemas.py         esquemas Pydantic (salida estructurada del LLM)
+│   ├── llm.py             cliente Ollama + trazas del flujo
+│   ├── asistente.py       orquestación Generador -> Validador (reintentos)
+│   ├── banco.py           banco de preguntas validadas
+│   ├── agents/
+│   │   ├── orientador.py  responde dudas del examen con RAG y citas
+│   │   ├── generador.py   genera preguntas ancladas al marco + ejemplo oficial
+│   │   ├── validador.py   reglas + resolución a ciegas (guardrail)
+│   │   └── evaluador.py   califica y explica errores
+│   └── rag/
+│       ├── loaders.py     lectura de PDF, texto y enlaces web + metadatos
+│       ├── chunking.py    fragmentación con solapamiento
+│       ├── store.py       embeddings (Ollama) + base vectorial (ChromaDB)
+│       └── ingest.py      proceso de indexación
+├── scripts/               utilidades de línea de comandos
+└── docs/diseno.md         análisis y diseño
+```
