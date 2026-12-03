@@ -17,17 +17,28 @@ class Banco:
         self.ruta = Path(ruta)
         self.ruta.parent.mkdir(parents=True, exist_ok=True)
         self.preguntas: list[Pregunta] = []
-        if self.ruta.exists():
+        self._mtime = None
+        self.recargar()
+
+    def recargar(self) -> None:
+        """Vuelve a leer el archivo si cambió (p. ej. si scripts.generar_banco agregó preguntas)."""
+        if not self.ruta.exists():
+            return
+        mtime = self.ruta.stat().st_mtime
+        if mtime != self._mtime:
             data = json.loads(self.ruta.read_text(encoding="utf-8"))
             self.preguntas = [Pregunta(**d) for d in data]
+            self._mtime = mtime
 
     def guardar(self) -> None:
         self.ruta.write_text(
             json.dumps([p.model_dump() for p in self.preguntas], ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
+        self._mtime = self.ruta.stat().st_mtime
 
     def agregar(self, p: Pregunta) -> None:
+        self.recargar()
         self.preguntas.append(p)
         self.guardar()
 

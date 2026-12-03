@@ -64,6 +64,34 @@ Uso exclusivamente académico; los PDF no se incluyen en el repositorio público
 
 ## Uso
 
+### Interfaz web
+
+```powershell
+streamlit run app.py
+```
+
+Se abre en el navegador (http://localhost:8501) con cinco pestañas:
+
+| Página | Qué hace |
+|---|---|
+| Orientación | Chat con el agente Orientador: dudas del examen respondidas con los documentos y sus fuentes |
+| Práctica | Genera una pregunta por módulo, competencia y dificultad; califica, explica y muestra el flujo de agentes y el veredicto del Validador |
+| Simulacro | Examen cronometrado, una pregunta a la vez con mapa de preguntas; resultado por competencia y revisión |
+| Mi progreso | Aciertos por módulo y competencia; recomienda qué reforzar y lleva a practicarlo |
+| Documentos | Subir PDF o enlaces al RAG, quitar documentos y probar la búsqueda semántica |
+
+La barra lateral tiene la navegación, el estado de Ollama y la configuración (servidor, modelo, temperatura,
+top-k, contexto y tamaño de fragmento). El tema visual (paleta petróleo/ámbar, fuentes Inter y Space Grotesk)
+está en `.streamlit/config.toml`.
+
+### Banco de preguntas (para simulacros)
+
+```powershell
+python -m scripts.generar_banco --por-modulo 5     # tarda 1-3 min por pregunta
+```
+
+### Línea de comandos
+
 ```powershell
 # Indexar el corpus en la base vectorial (ChromaDB)
 python -m scripts.indexar_corpus            # agrega/actualiza
@@ -116,6 +144,9 @@ asistente_saberpro/
 │       ├── chunking.py    fragmentación con solapamiento
 │       ├── store.py       embeddings (Ollama) + base vectorial (ChromaDB)
 │       └── ingest.py      proceso de indexación
+├── app.py                 interfaz web (Streamlit): navegación entre páginas
+├── ui/                    una página por archivo + estilos y componentes comunes
+├── .streamlit/config.toml tema visual
 ├── scripts/               utilidades de línea de comandos
 └── docs/diseno.md         análisis y diseño
 ```

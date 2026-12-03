@@ -1,0 +1,38 @@
+# Tema visual del Asistente Saber Pro (ver docs/diseno.md, sección de interfaz)
+
+[theme]
+base = "light"
+primaryColor = "#0E5866"
+backgroundColor = "#F4F6F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14232B"
+linkColor = "#0E5866"
+borderColor = "#D9E1E4"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+baseRadius = "0.5rem"
+blueColor = "#0E5866"
+blueBackgroundColor = "#E2EEF0"
+blueTextColor = "#0A4652"
+greenColor = "#1D7A4C"
+greenBackgroundColor = "#E3F3EA"
+greenTextColor = "#14532F"
+redColor = "#B42318"
+redBackgroundColor = "#FBEAE8"
+redTextColor = "#8F1C13"
+yellowColor = "#C98A12"
+yellowBackgroundColor = "#FBF1DC"
+yellowTextColor = "#3D2B00"
+
+[theme.sidebar]
+backgroundColor = "#0B3D47"
+secondaryBackgroundColor = "#14505C"
+textColor = "#FFFFFF"
+primaryColor = "#F2B33D"
+borderColor = "#2A5F6A"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
