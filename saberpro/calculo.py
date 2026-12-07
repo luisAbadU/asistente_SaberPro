@@ -2,7 +2,7 @@
 
 El LLM no hace aritmética de forma confiable, así que propone FÓRMULAS con variables
 y este módulo las evalúa. Solo se permiten números, variables, + - * / ** %, paréntesis
-y algunas funciones (abs, min, max, round, sum, sqrt). No se usa eval().
+y algunas funciones (abs, min, max, round, sum, sqrt, ceil, floor). No se usa eval().
 """
 from __future__ import annotations
 
@@ -17,6 +17,7 @@ _OPS = {
     ast.USub: operator.neg, ast.UAdd: operator.pos,
 }
 _FUNCS = {"abs": abs, "min": min, "max": max, "round": round, "sqrt": math.sqrt,
+          "ceil": math.ceil, "floor": math.floor,
           "sum": lambda *a: sum(a[0]) if len(a) == 1 and isinstance(a[0], (list, tuple)) else sum(a)}
 
 
@@ -37,7 +38,8 @@ def evaluar(expresion: str, variables: dict[str, float]) -> float:
             return float(n.value)
         if isinstance(n, ast.Name):
             if n.id not in variables:
-                raise ErrorCalculo(f"Variable no definida: {n.id}")
+                raise ErrorCalculo(f"La fórmula usa '{n.id}', que no está en 'variables': decláralo con su valor "
+                                   f"tal como aparece en el contexto, o no lo uses.")
             return float(variables[n.id])
         if isinstance(n, ast.BinOp) and type(n.op) in _OPS:
             a, b = ev(n.left), ev(n.right)

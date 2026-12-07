@@ -63,7 +63,7 @@ SYSTEM_FORMULA = """Eres un experto en Razonamiento Cuantitativo de Saber Pro.
 Lee el contexto y la pregunta, identifica EXACTAMENTE qué cantidad se pide y escribe la fórmula que la calcula.
 Ojo con las trampas comunes: "porcentaje de disminución" es lo que disminuyó (no lo que queda);
 "variación porcentual" se calcula respecto al valor inicial; "cuánto falta" no es "cuánto hay".
-Usa SOLO los nombres de variables dados, números, + - * / ** ( ) y abs, min, max, round, sqrt.
+Usa SOLO los nombres de variables dados, números, + - * / ** ( ) y abs, min, max, round, sqrt, ceil, floor.
 En "razonamiento" escribe máximo 50 palabras. No calcules el resultado.
 Responde únicamente con el JSON solicitado."""
 

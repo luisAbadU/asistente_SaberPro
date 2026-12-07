@@ -67,7 +67,8 @@ Reglas:
 - "variables": cada dato que usa la fórmula, con nombre snake_case y su valor EXACTO tal como aparece en el
   contexto (si el contexto dice "15 %", el valor es 15; si dice "$3.500.000", el valor es 3500000).
 - "formula_correcta": responde EXACTAMENTE lo que pregunta el enunciado. Usa solo nombres de variables,
-  números, + - * / ** ( ) y las funciones abs, min, max, round, sqrt.
+  números, + - * / ** ( ) y las funciones abs, min, max, round, sqrt, ceil (redondear hacia arriba)
+  y floor (hacia abajo). Toda variable de la fórmula debe estar declarada en "variables".
 - "distractores": exactamente 3 errores típicos de estudiantes (dividir entre el valor equivocado, olvidar
   multiplicar por 100, usar un dato de otra fila, sumar en vez de restar, no hacer un paso...),
   cada uno con su fórmula. Deben producir resultados distintos entre sí y distintos del correcto.

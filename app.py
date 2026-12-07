@@ -5,7 +5,7 @@ El tema visual (paleta y fuentes) está en .streamlit/config.toml; las páginas,
 """
 import streamlit as st
 
-from ui import documentos, orientacion, practica, progreso, simulacro
+from ui import documentos, orientacion, practica, progreso, revision, simulacro
 from ui.base import PAGINAS, preparar
 
 st.set_page_config(page_title="Asistente Saber Pro", page_icon=":material/school:", layout="wide")
@@ -28,6 +28,7 @@ PAGINAS.update({
     "progreso": st.Page(_pagina(progreso), title="Mi progreso", icon=":material/insights:", url_path="progreso"),
     "documentos": st.Page(_pagina(documentos), title="Documentos", icon=":material/library_books:",
                           url_path="documentos"),
+    "revision": st.Page(_pagina(revision), title="Revisión", icon=":material/fact_check:", url_path="revision"),
 })
 
 navegacion = st.navigation(list(PAGINAS.values()), position="hidden")

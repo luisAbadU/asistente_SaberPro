@@ -79,6 +79,12 @@ class ResolucionLLM(BaseModel):
     D: VeredictoOpcion
 
 
+class RespuestaLLM(BaseModel):
+    """El agente resuelve una pregunta (se usa para evaluar el sistema con preguntas oficiales)."""
+    razonamiento: str = Field(description="Análisis breve de las opciones (máximo 60 palabras)")
+    respuesta: Letra
+
+
 class RetroalimentacionLLM(BaseModel):
     mensaje: str
     consejo: str
