@@ -61,7 +61,34 @@ proyecto_final/
 ```
 
 Fuente: Instituto Colombiano para la Evaluación de la Educación (Icfes), www.icfes.gov.co.
-Uso exclusivamente académico; los PDF no se incluyen en el repositorio público.
+Uso exclusivamente académico; los PDF no se incluyen en el repositorio público. En la entrega del
+curso (Moodle) la carpeta `corpus/` va incluida junto al proyecto.
+
+### Documentos usados y dónde descargarlos
+
+Los nombres de archivo no importan (el módulo se detecta por palabras clave del nombre), pero cada
+PDF debe ir en su carpeta.
+
+| Carpeta | Documento | Descarga |
+|---|---|---|
+| `genericos/` | Guía de orientación Saber Pro, módulos genéricos 2026-2 | [Guías de orientación Saber Pro](https://www.icfes.gov.co/evaluaciones-icfes/acerca-del-examen-saber-pro/guias-de-orientacion-examen-saber-pro/) |
+| `genericos/` | Marco de referencia Lectura Crítica | [PDF](https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.%C2%B0-Saber-TyT-y-Saber-Pro-2021.pdf) |
+| `genericos/` | Marco de referencia Razonamiento Cuantitativo | [PDF](https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf) |
+| `genericos/` | Marco de referencia Competencias Ciudadanas | [PDF](https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf) |
+| `genericos/` | Marco de referencia Comunicación Escrita | [PDF](https://www.icfes.gov.co/wp-content/uploads/2024/11/Marco-de-referencia-Modulo-Comunicacion-Escrita-Saber-Pro.pdf) |
+| `genericos/` | Marco de referencia Inglés | [PDF](https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf) |
+| `especificos/` | Guía de orientación Diseño de Software 2026-2 | [PDF](https://www.icfes.gov.co/wp-content/uploads/2026/05/diseno-de-software-saber-pro-2026-2.pdf) |
+| `ejemplos/` | Cuadernillo de preguntas Lectura Crítica (2026) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+| `ejemplos/` | Cuadernillo de preguntas Razonamiento Cuantitativo (2018) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+| `ejemplos/` | Cuadernillo de preguntas Competencias Ciudadanas (2018) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+| `ejemplos/` | Cuadernillo de preguntas Comunicación Escrita (2018) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+| `ejemplos/` | Cuadernillo de preguntas Inglés (2024) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+| `ejemplos/` | Cuadernillo de preguntas Diseño de Software (2018) | [Caja de herramientas Saber Pro](https://www.icfes.gov.co/caja-de-herramientas-saber-pro/) |
+
+Con los 13 documentos, `python -m scripts.indexar_corpus` debe terminar con 962 fragmentos.
+`scripts.extraer_icfes` busca dos cuadernillos por nombre: el de Lectura Crítica debe llamarse
+`cuadernillo-lectura-critica…pdf` y el de Competencias Ciudadanas debe contener `competencias_ciudadanas`
+(así se llaman al descargarlos del Icfes).
 
 ## Uso
 
