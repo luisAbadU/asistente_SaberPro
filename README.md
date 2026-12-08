@@ -6,6 +6,7 @@ las califica y explica los errores, y arma simulacros cronometrados.
 Todo corre **localmente** con modelos abiertos vía [Ollama](https://ollama.com).
 
 Proyecto final – Sistemas Inteligentes Computacionales 2026-2 (Opción 11).
+Universidad Nacional de Colombia, Sede Manizales. Autor: Luis Miguel Abad Hernández.
 
 ---
 
@@ -79,6 +80,7 @@ Se abre en el navegador (http://localhost:8501) con cinco pestañas:
 | Simulacro | Examen cronometrado, una pregunta a la vez con mapa de preguntas; resultado por competencia y revisión |
 | Mi progreso | Aciertos por módulo y competencia; recomienda qué reforzar y lleva a practicarlo |
 | Documentos | Subir PDF o enlaces al RAG, quitar documentos y probar la búsqueda semántica |
+| Revisión | Evaluación humana de las preguntas del banco (caso de estudio) |
 
 La barra lateral tiene la navegación, el estado de Ollama y la configuración (servidor, modelo, temperatura,
 top-k, contexto y tamaño de fragmento). El tema visual (paleta petróleo/ámbar, fuentes Inter y Space Grotesk)
@@ -107,6 +109,35 @@ python -m scripts.probar_agentes orientar "¿cuánto dura el examen?"
 python -m scripts.buscar "¿cuántas preguntas tiene el módulo de lectura crítica?"
 python -m scripts.buscar "textos discontinuos" --modulo lectura_critica -k 3
 ```
+
+## Caso de estudio (evaluación del sistema)
+
+```powershell
+python -m scripts.extraer_icfes     # 49 preguntas oficiales (Lectura Crítica y Competencias Ciudadanas) con su clave
+python -m scripts.evaluar_icfes     # el modelo las resuelve con y sin RAG (~25 min); se puede interrumpir y reanudar
+```
+
+La revisión humana de las preguntas del banco se hace en la página **Revisión** de la aplicación
+(clave correcta, si evalúa la competencia y calidad de 1 a 5).
+
+Resultados obtenidos (copias en `docs/resultados/`):
+
+| Medida | Resultado |
+|---|---|
+| Intentos de generación aprobados por el Validador | 33 de 40 (82,5 %) |
+| Claves correctas según revisión humana (33 preguntas) | 28 (84,8 %) |
+| Preguntas que evalúan la competencia indicada | 20 (60,6 %) |
+| Calidad promedio (1–5) | 3,15 |
+| Preguntas oficiales resueltas sin RAG / con RAG (49) | 42 (86 %) / 41 (84 %), McNemar p = 1,0 |
+
+El análisis completo está en el informe final del proyecto, entregado por separado.
+
+| Archivo en `docs/resultados/` | Contenido |
+|---|---|
+| `registro_banco.csv` | Cada intento de generación: módulo, competencia, dificultad, intentos, tiempo, tokens, motivos de rechazo |
+| `banco_preguntas.json` | Las 33 preguntas generadas y validadas |
+| `revision_banco.json`, `revision_resumen.json` | Revisión humana por pregunta y resumen por módulo |
+| `evaluacion_icfes.csv`, `evaluacion_resumen.json` | Respuesta del modelo a cada pregunta oficial, con y sin RAG, y la tabla resumen |
 
 ## Parámetros (`.env`)
 
@@ -148,5 +179,7 @@ asistente_saberpro/
 ├── ui/                    una página por archivo + estilos y componentes comunes
 ├── .streamlit/config.toml tema visual
 ├── scripts/               utilidades de línea de comandos
-└── docs/diseno.md         análisis y diseño
+└── docs/
+    ├── diseno.md          notas de análisis y diseño
+    └── resultados/        datos del caso de estudio
 ```

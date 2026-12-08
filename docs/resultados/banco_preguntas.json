@@ -1,0 +1,1101 @@
+[
+  {
+    "contexto": "En la última década, el aumento de los precios del combustible ha provocado un desplazamiento masivo hacia modos de transporte más económicos, como el bicicleta y el caminante. Sin embargo, muchas ciudades han seguido expandiendo sus redes vial sin considerar las necesidades de estos usuarios, lo que genera rutas inseguras y falta de infraestructura dedicada. Un arquitecto propuso un plan urbano donde se reduce el espacio para coches en favor de carriles bici amplios y zonas peatonales protegidas, argumentando que esto mejoraría la calidad del aire y reduciría los accidentes viales. La propuesta también incluye la creación de centros de mantenimiento públicos gratuitos para ciclistas y una red de iluminación nocturna en todas las aceras.",
+    "enunciado": "Según el texto propuesto, ¿cuál es la relación lógica entre la expansión desmedida de las redes viales existentes y las condiciones actuales de los usuarios no motorizados?",
+    "opciones": {
+      "A": "La expansión de las redes viales ha generado una inseguridad mayor al no contemplar infraestructura específica para ciclistas y peatones.",
+      "B": "El desplazamiento hacia modos económicos es el único factor que explica la ausencia total de infraestructura dedicada en las ciudades.",
+      "C": "La mejora propuesta por el arquitecto demuestra que las redes viales actuales son suficientes y seguras para todos los tipos de usuarios.",
+      "D": "La falta de mantenimiento público y de iluminación nocturna es la causa principal del desplazamiento hacia modos de transporte económicos."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque el texto establece que la expansión vial se ha hecho sin considerar a estos usuarios, generando inseguridad y falta de infraestructura. La B falla al atribuir la causa a un solo factor ('únicamente') ignorando la falta de planificación urbanística mencionada. La C contradice el texto al afirmar que las redes actuales son seguras, cuando el texto indica lo contrario. La D invierte la causalidad: el desplazamiento económico precede a la falta de iluminación y mantenimiento.",
+    "id": "e489dbbdbe",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T22:46:50"
+  },
+  {
+    "contexto": "En la ciudad de Antioquia, el aumento de la temperatura durante los meses veraniegos ha obligado a muchas familias a buscar refugio en espacios públicos como plazas y parques. La Secretaría de Salud local advierte que este fenómeno puede derivar en deshidratación severa, especialmente en adultos mayores. Por ello, se han implementado puntos de agua potable distribuidos estratégicamente en las áreas más concurridas, así como campañas informativas sobre la hidratación adecuada. Sin embargo, algunos vecinos argumentan que si se hubiera planificado el parque central con mayor anticipación, incluyendo fuentes permanentes y zonas sombreadas, no habría surgido este tipo de crisis sanitarias.",
+    "enunciado": "¿Cuál es la relación lógica entre las acciones tomadas por la Secretaría de Salud y la experiencia previa mencionada en el texto?",
+    "opciones": {
+      "A": "La implementación de medidas reactivas como el agua potable responde a una falta de planificación inicial del parque.",
+      "B": "El éxito de las campañas informativas demuestra que la intervención temprana fue suficiente para evitar desastres mayores.",
+      "C": "Las fuentes permanentes propuestas por los vecinos son un problema administrativo que obstaculiza la gestión sanitaria actual.",
+      "D": "La crisis sanitaria actual valida científicamente la necesidad urgente de construir nuevos parques en la ciudad."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque el texto vincula explícitamente la medida actual (agua potable) con una situación hipotética previa (fuentes en el parque), estableciendo una relación causa-efecto basada en la falta de planificación anticipada. La opción B falla al atribuir éxito a campañas que, según el texto, se aplicaron tras el problema. La opción C invierte la relación al presentar como obstáculo algo descrito como una solución ideal. La opción D generaliza excesivamente la situación local a la necesidad ciudadana en su conjunto.",
+    "id": "bfdde7aba1",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T22:48:10"
+  },
+  {
+    "contexto": "El autor sostiene que la tecnología digital ha reconfigurado los hábitos de lectura, desplazando progresivamente al libro impreso como medio principal de acceso a la información. Según su argumentación, esta transformación no es lineal: aunque inicialmente se percibió como una amenaza existencial para el papel, eventualmente consolidó un nuevo ecosistema donde dispositivos móviles y aplicaciones digitales se han vuelto predominantes en espacios públicos y privados. El texto advierte que esta migración ha alterado las condiciones materiales de la lectura tradicional, creando barreras invisibles entre quienes poseen acceso a equipos tecnológicos y aquellos que dependen exclusivamente del formato físico.",
+    "enunciado": "De acuerdo con el fragmento presentado, ¿qué relación establece el autor entre la expansión de la tecnología digital y la situación actual de los libros impresos?",
+    "opciones": {
+      "A": "La tecnología digital ha eliminado por completo la existencia del libro impreso, haciendo obsoleto cualquier formato físico para el consumo de información.",
+      "B": "La migración a dispositivos digitales representa una etapa intermedia que, al final, fortalecerá nuevamente la relevancia histórica del libro impreso.",
+      "C": "El impacto de la tecnología digital ha generado un entorno donde coexisten múltiples formatos, pero solo los libros impresos mantienen su valor como fuente oficial de información.",
+      "D": "La expansión tecnológica ha transformado las condiciones materiales de la lectura tradicional, alterando el acceso a la información según la disponibilidad de equipos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La opción D es correcta porque resume con precisión la idea central sobre cómo la tecnología alteró las condiciones materiales y el acceso. La A es falsa porque el texto habla de un 'nuevo ecosistema' o desplazamiento progresivo, no de eliminación total. La B es falsa porque contradice la advertencia del autor sobre una transformación que consolidó nuevas barreras, no un fortalecimiento futuro del impreso. La C es falsa porque el texto menciona solo cambios en las condiciones materiales y acceso, sin atribuir valor oficial exclusivo a los libros impresos.",
+    "id": "93da490836",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "alta",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T22:49:10"
+  },
+  {
+    "contexto": "El alcalde de nuestra ciudad, conocido por su estilo directivo, firmó ayer una ordenanza que prohíbe la venta de bebidas alcohólicas en los parques públicos durante las horas del recreo infantil. Sin embargo, el mismo funcionario ha estado invitado a múltiples eventos nocturnos en clubes privados en los últimos meses. Un grupo de padres ciudadanos se reunió esta mañana para expresar su indignación ante esta situación y demandar la retiro del edil.",
+    "enunciado": "Según lo expuesto en el texto, ¿cuál es la postura principal de los padres reunidos?",
+    "opciones": {
+      "A": "Requieren que se eliminen todas las fiestas privadas donde acude el alcalde para evitar futuras contradicciones.",
+      "B": "Exigen su retiro debido a la discrepancia entre sus acciones personales y la prohibición que emitió.",
+      "C": "Solicitan al edil que deje de asistir a reuniones políticas para concentrarse en las leyes locales.",
+      "D": "Piden la derogación inmediata de todas las ordenanzas aprobadas durante el mandato actual del gobierno local."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es correcta porque los padres demandan su retiro específicamente por la contradicción entre la prohibición que emitió y su propia asistencia a eventos nocturnos, según el texto. La opción A falla al generalizar sobre 'todas las fiestas' y mencionar 'evitar contradicciones' como único objetivo, ignorando la demanda de retiro. La opción C es falsa porque el texto no menciona reuniones políticas ni que se concentre en leyes locales. La opción D invoca la derogación de 'todas las ordenanzas' y alude al 'mandato actual', información que el texto no contiene; solo habla de una ordenanza específica.",
+    "id": "27cf7d7a2d",
+    "modulo": "lectura_critica",
+    "competencia": "Identifica y entiende los contenidos locales que conforman un texto",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T22:50:29"
+  },
+  {
+    "contexto": "En la última década, las ciudades colombianas han experimentado una transformación radical impulsada por dos fuerzas convergentes: la expansión urbana descontrolada y el cambio climático. La construcción de grandes infraestructuras vial en periferias densamente pobladas ha fragmentado corredores ecológicos naturales, mientras que eventos meteorológicos extremos, como inundaciones repentinas, han dejado obsoletas las defensas costeras tradicionales diseñadas hace décadas. Ante esta realidad, los urbanistas proponen un modelo híbrido donde la planificación del suelo se subordina a la adaptación climática, integrando sistemas de drenaje natural y espacios verdes multifuncionales. Sin embargo, este enfoque requiere una reingeniería total de las zonificaciones actuales, lo cual implica renegociar intereses comerciales locales que históricamente han resistido cualquier modificación al ordenamiento territorial vigente.",
+    "enunciado": "Según el texto, ¿cómo se articulan las partes del argumento para establecer su sentido global?",
+    "opciones": {
+      "A": "Al demostrar que la presión inmobiliaria y los desastres naturales son causas independientes que operan simultáneamente sin influenciar mutuamente en la necesidad de cambios urbanísticos.",
+      "B": "Al presentar cómo las defensas costeras tradicionales, al ser obsoletas frente a los eventos extremos, obligan inevitablemente a renegociar intereses comerciales locales.",
+      "C": "Al mostrar que la expansión urbana descontrolada y el cambio climático actúan como fuerzas convergentes que hacen necesaria una reingeniería total del ordenamiento territorial vigente.",
+      "D": "Al argumentar que la integración de espacios verdes multifuncionales es suficiente por sí sola para resolver tanto las inundaciones repentinas como la fragmentación de corredores ecológicos sin necesidad de renegociar intereses."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La opción C es correcta porque sintetiza la articulación global del texto: identifica dos fuerzas convergentes (expansión y clima) que generan una consecuencia necesaria (reingeniería/renegociación). La A falla al afirmar que las causas son independientes, ignorando el texto que dice 'fuerzas convergentes'. La B generaliza en exceso al omitir la mención del cambio climático y centrarse solo en la obsolescencia de defensas. La D contradice el texto al sugerir que los espacios verdes resuelven el problema sin necesidad de renegociar intereses, cuando el texto establece esa reingeniería como un requisito indispensable.",
+    "id": "281ee2be2a",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T22:51:31"
+  },
+  {
+    "contexto": "Un arquitecto calculó que la construcción de una estructura requiere $800.000 y la compra de materiales adicionales suma $250.000. El contrato estipula un impuesto del 15 % sobre el total de los costos mencionados.",
+    "enunciado": "¿Cuál es el monto exacto que debe pagarse por el impuesto?",
+    "opciones": {
+      "A": "$157.500,00",
+      "B": "$120.000,00",
+      "C": "$21.000,00",
+      "D": "$1.207.500,00"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Primero se suman los costos de la estructura y los materiales para obtener el subtotal total. Luego, este subtotal se multiplica por el decimal del porcentaje impuesto (15 % es 0,15) para encontrar la cantidad a pagar. Cálculo: (800.000 + 250.000) * 0.15 = $157.500,00. B ($120.000,00): Aplicar el impuesto solo al costo de la estructura. C ($21.000,00): Usar la tasa de interés mensual como porcentaje anual incorrectamente sin convertir a decimal. D ($1.207.500,00): Sumar el monto del impuesto con los costos totales en lugar de calcularlo por separado.",
+    "id": "fd9f4f9fc1",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Formulación y ejecución",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 31",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "costo_estructura": 800000.0,
+        "costo_materiales": 250000.0
+      },
+      "formula_correcta": "(costo_estructura + costo_materiales) * 0.15",
+      "distractores": [
+        {
+          "error": "Aplicar el impuesto solo al costo de la estructura",
+          "formula": "costo_estructura * 0.15"
+        },
+        {
+          "error": "Sumar el monto del impuesto con los costos totales en lugar de calcularlo por separado",
+          "formula": "(costo_estructura + costo_materiales) + (costo_estructura + costo_materiales) * 0.15"
+        },
+        {
+          "error": "Usar la tasa de interés mensual como porcentaje anual incorrectamente sin convertir a decimal",
+          "formula": "(costo_estructura + costo_materiales) * 0.02"
+        }
+      ],
+      "unidad": "$",
+      "valores": {
+        "correcta": 157500.0,
+        "d1": 120000.0,
+        "d2": 1207500.0,
+        "d3": 21000.0
+      }
+    },
+    "creada": "2026-12-02T22:53:04"
+  },
+  {
+    "contexto": "Un técnico de servicios reportó que la factura final por reparación del sistema eléctrico fue de $45.000. El técnico afirmó que este monto representa exactamente el 90 % del costo total estimado original antes de aplicar descuentos.",
+    "enunciado": "¿Cuál era el costo total estimado original según el informe del técnico?",
+    "opciones": {
+      "A": "$56.250",
+      "B": "$50.000",
+      "C": "$44.910",
+      "D": "$500"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Para encontrar el valor original, se debe dividir la factura final entre el porcentaje aplicado convertido a decimal. Cálculo: 45.000 / (90 / 100) = $50.000. A ($56.250): Calcular cuánto falta para llegar al 100 % en lugar del valor original. C ($44.910): Restar el porcentaje del valor total (errores de resta). D ($500): Usar solo el porcentaje como divisor sin convertirlo a decimal.",
+    "id": "d00c919d12",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Argumentación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "factura_final": 45000.0,
+        "porcentaje_aplicado": 90.0
+      },
+      "formula_correcta": "factura_final / (porcentaje_aplicado / 100)",
+      "distractores": [
+        {
+          "error": "Usar solo el porcentaje como divisor sin convertirlo a decimal",
+          "formula": "factura_final / porcentaje_aplicado"
+        },
+        {
+          "error": "Restar el porcentaje del valor total (errores de resta)",
+          "formula": "factura_final - porcentaje_aplicado"
+        },
+        {
+          "error": "Calcular cuánto falta para llegar al 100 % en lugar del valor original",
+          "formula": "factura_final / ((porcentaje_aplicado / 100) - 0.1)"
+        }
+      ],
+      "unidad": "$",
+      "valores": {
+        "correcta": 50000.0,
+        "d1": 500.0,
+        "d2": 44910.0,
+        "d3": 56250.0
+      }
+    },
+    "creada": "2026-12-02T22:58:39"
+  },
+  {
+    "contexto": "Un arquitecto afirma que la cantidad de baldosas necesarias para cubrir una pared es proporcional al área de dicha pared. Si se necesitan 48 baldosas para cubrir una pared de 12 m², ¿cuántas baldosas son necesarias para cubrir una pared de 30 m²?",
+    "enunciado": "¿Cuántas baldosas son necesarias para cubrir una pared de 30 m²?",
+    "opciones": {
+      "A": "19 baldosas",
+      "B": "120 baldosas",
+      "C": "2 baldosas",
+      "D": "3 baldosas"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Primero se calcula la cantidad de baldosas por metro cuadrado dividiendo el número total de baldosas del caso de referencia entre su área. Luego, este valor unitario se multiplica por el área nueva para obtener la cantidad total requerida. Cálculo: round(48 / 12 * 30) = 120 baldosas. A (19 baldosas): Usar el área en lugar del número de baldosas. C (2 baldosas): Sumar las áreas y dividir el total de baldosas. D (3 baldosas): Restar las áreas y multiplicar.",
+    "id": "7338249322",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Argumentación",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "baldosas_referencia": 48.0,
+        "area_referencia": 12.0,
+        "area_nueva": 30.0
+      },
+      "formula_correcta": "round(baldosas_referencia / area_referencia * area_nueva)",
+      "distractores": [
+        {
+          "error": "Usar el área en lugar del número de baldosas",
+          "formula": "round(baldosas_referencia / area_nueva * area_referencia)"
+        },
+        {
+          "error": "Restar las áreas y multiplicar",
+          "formula": "round(baldosas_referencia / (area_nueva - area_referencia))"
+        },
+        {
+          "error": "Sumar las áreas y dividir el total de baldosas",
+          "formula": "round((baldosas_referencia + 48) / (area_referencia + area_nueva))"
+        }
+      ],
+      "unidad": "baldosas",
+      "valores": {
+        "correcta": 120.0,
+        "d1": 19.0,
+        "d2": 3.0,
+        "d3": 2.0
+      }
+    },
+    "creada": "2026-12-02T22:59:18"
+  },
+  {
+    "contexto": "En Colombia, la Constitución Política de 1991 establece que el Estado es social y de derecho, garantizando derechos fundamentales a todos los ciudadanos. Según este marco legal, las personas tienen obligaciones inherentes a su condición humana y social, tales como cumplir con las leyes vigentes y defender al país en tiempos de conflicto armado. No se considera deber ciudadano el pago de impuestos únicamente para fines personales o la obligación de votar en cada elección política.",
+    "enunciado": "¿Cuál de las siguientes afirmaciones sobre los deberes ciudadanos consagrados en la Constitución Política de 1991 es correcta?",
+    "opciones": {
+      "A": "El deber principal del ciudadano es asegurar su propio bienestar económico sin importar las consecuencias para el Estado.",
+      "B": "Los ciudadanos deben abstenerse de cumplir las leyes cuando estas no beneficien directamente a sus intereses personales.",
+      "C": "Un deber fundamental del ciudadano en Colombia incluye la defensa del país y el cumplimiento de las obligaciones legales establecidas por la Constitución.",
+      "D": "La Constitución obliga a los ciudadanos a votar obligatoriamente en todas las elecciones para mantener el orden político del Estado."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La opción C es correcta porque refleja adecuadamente los deberes constitucionales de defender al país y cumplir la ley. La A falla al priorizar el bienestar individual sobre las obligaciones estatales. La B invierte la lógica al sugerir que se deben ignorar las leyes si no benefician al individuo, contradiciendo el concepto de Estado Social. La D generaliza erróneamente la obligación de votar como universal y absoluta, ya que la Constitución no estipula el voto obligatorio.",
+    "id": "ca401c87fd",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Conocimientos",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 22",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 31",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 42",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 30"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:08:30"
+  },
+  {
+    "contexto": "En una asamblea comunitaria sobre la renovación de aceras, un vecino propuso: 'Debemos construir estas obras inmediatamente para evitar que los jóvenes cometan delincuencia en esas zonas'. Otro participante replicó: 'Esa es una generalización injusta; no todos los jóvenes son delincuentes y las obras dependen de múltiples factores como el presupuesto municipal y la planificación urbana.', El primero argumentó que su postura tiene respaldo en el artículo 74 de la Constitución Política de 1991, el cual reconoce al Estado como garante del disfrute pleno de los derechos humanos.",
+    "enunciado": "¿Qué análisis crítico permite detectar la debilidad lógica en la propuesta inicial y cómo se relaciona este error con los principios constitucionales mencionados?",
+    "opciones": {
+      "A": "La postura inicial generaliza sobre un grupo social específico al vincular directamente las obras públicas con la prevención de delitos sin considerar otras variables sociales.",
+      "B": "El argumento inicial es sólido porque el artículo 74 constitucional establece una obligación directa del Estado para eliminar todos los factores que puedan generar la delincuencia juvenil.",
+      "C": "La propuesta inicial se beneficia de un análisis multiperspectivista al reconocer desde el inicio que diferentes actores sociales tienen intereses contrapuestos en la gestión municipal.",
+      "D": "El segundo participante comete un error al invocar prejuicios sobre los jóvenes, ya que el artículo 74 constitucional solo protege derechos individuales y no regula la relación entre obras públicas y crimen."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque identifica que el primer argumento generaliza la culpabilidad de 'todos los jóvenes' al atribuir un único origen (las malas condiciones) a un problema complejo, contradiciendo la complejidad social. El artículo 74 establece la garantía del disfrute de derechos, no una fórmula mágica donde construir aceras soluciona todo el crimen; por tanto, la generalización ignora la 'solidez' y 'pertinencia' requeridas para evaluar argumentos (Competencia Argumentación). La opción B falla al atribuir al texto constitucional una obligación directa de eliminar 'todos los factores', lo cual no está en el artículo 74. La opción C es falsa porque el primer participante no realiza un análisis multiperspectivista, sino que presenta una visión reduccionista. La opción D es incorrecta porque aunque menciona prejuicios, afirma erróneamente que el artículo 74 solo protege derechos individuales sin regular la relación entre obras y crimen; además, el segundo participante no cometió un error al invocar prejuicios, sino que los develó críticamente.",
+    "id": "201fefc243",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Argumentación",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 22",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 37",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 43",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 32"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:09:57"
+  },
+  {
+    "contexto": "Un grupo de vecinos se reúne para decidir sobre la instalación de un parque lineal frente a una fábrica contaminante. El vecino Carlos, abogado por derecho propio, defiende su postura argumentando que las empresas deben compensar económicamente el daño ambiental causado, apelando a la responsabilidad solidaria del Estado y los particulares prevista en la Constitución Política de 1991. Por su parte, la empresa propietaria sostiene que invertirá en tecnologías limpias para evitar multas futuras, citando la obligación constitucional de promover una economía sostenible y un desarrollo productivo equilibrado. El presidente del grupo no opta por elegir a favor de uno u otro, sino que propone crear un comité mixto donde ambos grupos presenten sus propuestas antes de tomar cualquier decisión final.",
+    "enunciado": "¿Cuál es la mejor estrategia para el presidente del grupo de vecinos según los principios del multiperspectivismo en situaciones de conflicto social?",
+    "opciones": {
+      "A": "Proclamar inmediatamente como ilegal la postura de la empresa al haberla desvirtuado su argumento sobre la inversión en tecnologías limpias.",
+      "B": "Decidir a favor de Carlos basándose exclusivamente en la autoridad de su profesión y la carga retórica de sus citas legales.",
+      "C": "Rechazar las dos propuestas como insuficientes porque ninguna menciona explícitamente el principio de desarrollo sostenible.",
+      "D": "Estructurar un proceso deliberativo que valide los distintos argumentos de Carlos y la empresa para armar una solución integral."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La opción D es correcta porque refleja la capacidad de analizar perspectivas diversas y proponer soluciones basadas en ellas, tal como exige el multiperspectivismo. La A falla al generalizar la ilegalidad sin integrar las posiciones oír a todos los actores. La B falla al priorizar una cosmovisión sobre otra (autoridad/retórica) en lugar de analizar ambas. La C falla al descartar premisas válidas presentadas por uno de los grupos y no propone ninguna solución concreta.",
+    "id": "a216331954",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Multiperspectivismo",
+    "dificultad": "alta",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 37",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 23",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:11:57"
+  },
+  {
+    "contexto": "En la Ciudadanía Mística, una organización comunitaria busca implementar un programa de limpieza urbana para mejorar la calidad del aire y recuperar espacios verdes. El comité está compuesto por tres actores principales: los habitantes del barrio (dimensión social), el consejo municipal (dimensión política) y un grupo de voluntarios locales (dimensión organizativa). Las discusiones han revelado que, si bien la participación ciudadana es alta, el presupuesto asignado por el municipio ha sido insuficiente para cubrir los materiales necesarios. Ante esta limitancia financiera, el comité propone reubicar la jornada de limpieza del sábado a un domingo más lejano en lugar de una tarde festiva del mismo día. Como consecuencia directa de esta decisión, se ha evitado que algunos vecinos puedan asistir debido a sus compromisos laborales, reduciendo así el número total de participantes activos.",
+    "enunciado": "¿Cuál es la relación sistémica entre las dimensiones política y social en la propuesta realizada por el comité?",
+    "opciones": {
+      "A": "La decisión de cambiar la fecha de limpieza prioriza la viabilidad financiera, lo que garantiza la sostenibilidad del proyecto a largo plazo independientemente del nivel de participación.",
+      "B": "El ajuste horario busca equilibrar las dimensiones política y social al redistribuir el presupuesto disponible entre actividades programadas sin nueva financiación.",
+      "C": "La reubicación de la jornada genera un conflicto sistémico donde la reducción en la dimensión organizativa complica la resolución del problema ambiental inicial.",
+      "D": "La modificación del horario demuestra que las acciones en una dimensión no afectan a las demás, validando así el enfoque aislado de cada grupo de actuantes."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La respuesta correcta es C porque el texto establece que la decisión (cambiar fecha) tuvo como consecuencia directa una reducción en la participación (dimensión social/organizativa), evidenciando un efecto negativo interdimensional. El distractor A falla al generalizar sobre sostenibilidad a largo plazo sin mención de ello; B falla al inventar una redistribución presupuestal no existente en el texto; D falla al contradecir explícitamente la causalidad presentada donde una acción sí afecta a las dimensiones.",
+    "id": "c42f2a95f7",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Pensamiento sistémico",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 38",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 40",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 31",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 35"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:13:06"
+  },
+  {
+    "contexto": "En un debate público, se sostiene que 'la participación ciudadana es exclusiva de aquellos ciudadanos que han ejercido el voto registrado'. Por otro lado, una organización comunitaria argumenta que 'el derecho a la participación política y social abarca también la acción directa en organizaciones civiles sin necesidad de ser votante', citando principios fundamentales del Estado Social de Derecho. Un estudiante debe determinar qué afirmación se alinea mejor con los deberes y derechos consagrados en la Constitución Política de 1991 y las competencias ciudadanas evaluadas.",
+    "enunciado": "Según los fundamentos del modelo de Estado Social de Derecho y el análisis de las competencias ciudadanas, ¿qué relación establece entre el derecho a la participación política y la condición de votante registrado?",
+    "opciones": {
+      "A": "El ejercicio pleno de la participación política exige necesariamente que el ciudadano cumpla con todos los deberes electorales antes de acceder a cualquier forma de acción cívica.",
+      "B": "La Constitución Política consagra la participación como un derecho inherente a la ciudadanía, el cual trasciende la condición específica de haber ejercido o no el voto registrado.",
+      "C": "Las organizaciones civiles carecen de legitimidad para proponer soluciones políticas si sus integrantes no cuentan con registro electoral vigente en el país.",
+      "D": "La participación directa en asuntos públicos y sociales se limita estrictamente a aquellas personas que han obtenido la cualificación como votante registrado."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es correcta porque la Constitución Política de 1991 reconoce derechos fundamentales que no dependen del ejercicio pasivo del voto; la participación política y social es un derecho inherente. La A falla al confundir deberes con requisitos de acceso a cualquier participación, contradiciendo el carácter amplio de los derechos consagrados. La C falla al generalizar que la legitimidad depende exclusivamente del registro electoral, ignorando otras bases de participación ciudadana. La D falla al establecer una limitación exclusiva basada en el voto registrado, cuando la Constitución protege la acción cívica más amplia.",
+    "id": "2274233ed6",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Conocimientos",
+    "dificultad": "alta",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 22",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 31",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 42",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 30"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:15:02"
+  },
+  {
+    "contexto": "El municipio de San José decidió implementar un plan de reforestación con especies nativas para proteger su cuenca hídrica. Durante la primera fase del proyecto, se identificaron dos sectores prioritarios: el valle superior y la ladera media. En el valle superior, se seleccionaron árboles de rápido crecimiento que requieren poca agua. En la ladera media, donde abundan los suelos arcillosos, se optó por arbustos resistentes a las inundaciones. El alcalde del municipio expresó su satisfacción con la distribución equilibrada de los recursos entre ambos sectores, destacando que así se garantiza la seguridad del suministro para toda la comunidad.",
+    "enunciado": "Según el plan descrito en el texto, ¿cuál es la característica principal que justifica la elección de las plantas en cada sector?",
+    "opciones": {
+      "A": "Se priorizó el costo bajo de mantenimiento de los árboles en comparación con la dificultad de cuidar los arbustos.",
+      "B": "Las especies seleccionadas fueron aquellas que poseen mayor resistencia a las sequías y al viento extremo.",
+      "C": "La distribución se realizó considerando la aptitud de cada zona para sostener el tipo específico de vegetación elegido.",
+      "D": "Se eligieron plantas por su capacidad para acelerar la recuperación del suelo, independientemente de su origen local."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La opción C es correcta porque el texto establece que en el valle superior se usaron árboles que requieren poca agua (aptitud hídrica) y en la ladera media arbustos resistentes a inundaciones (aptidad de suelos), mostrando una selección basada en las características específicas de cada zona. El distractor A es falso al invención del dato sobre costos, que no aparecen mencionados. El distractor B es falso al generalizar sobre sequía y viento, cuando el texto solo menciona agua e inundaciones. El distractor D es falso por contradecir la premisa de usar especies nativas para proteger la cuenca y al afirmar que el origen local fue irrelevante.",
+    "id": "22520def32",
+    "modulo": "lectura_critica",
+    "competencia": "Identifica y entiende los contenidos locales que conforman un texto",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:15:44"
+  },
+  {
+    "contexto": "El autor sostiene que la educación formal ha priorizado la memorización de datos aislados, lo que ha resultando en una incapacidad para conectar ideas distintas al momento de realizar un análisis crítico. Al observar este fenómeno, concluye que si se elimina el énfasis en el aprendizaje fragmentado y se incentiva la integración constante de conceptos diversos durante las clases, entonces los estudiantes desarrollarán la habilidad necesaria para construir argumentos coherentes basados en la relación entre múltiples fuentes.",
+    "enunciado": "Según el desarrollo del autor presentado, ¿qué implicación lógica establece sobre la relación entre la eliminación del aprendizaje fragmentado y el desarrollo de la capacidad argumentativa?",
+    "opciones": {
+      "A": "La eliminación del aprendizaje fragmentado impide que los estudiantes construyan argumentos coherentes al no dejar espacio suficiente para la reflexión individual profunda.",
+      "B": "El énfasis exclusivo en datos aislados fortalece la capacidad de conectar ideas, ya que obliga al alumno a memorizar patrones repetitivos y predecibles.",
+      "C": "La incentivar la integración constante de conceptos diversos durante las clases permite desarrollar la habilidad necesaria para construir argumentos coherentes.",
+      "D": "Si se elimina el énfasis en el aprendizaje fragmentado, los estudiantes perderán la base factual requerida para realizar un análisis crítico riguroso y fundamentado."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La opción C es correcta porque refleja la premisa causal del texto: eliminar lo fragmentado e incentivar la integración lleva al desarrollo de argumentos coherentes. La A falla al invertir la consecuencia, sugiriendo que el cambio impide en lugar de permitir los argumentos. La B contradice el texto al afirmar que los datos aislados fortalecen la conexión, cuando el autor dice lo contrario. La D es falsa porque el autor no menciona la pérdida de base factual como obstáculo, sino que vincula el cambio pedagógico directamente con la mejora argumentativa.",
+    "id": "866ef8b5f4",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:17:32"
+  },
+  {
+    "contexto": "En una asamblea escolar sobre la reforma educativa, un estudiante sostiene que 'La Constitución de 1991 garantiza derechos fundamentales solo para los ciudadanos mayores de edad y tiene poco sentido hablar de participación política con menores'. Un docente interviene señalando que la Carta Magna establece expresamente el deber del Estado de proteger a la niñez y establecer mecanismos para su participación, reconociendo a los niños y niñas como sujetos de derecho desde muy temprana edad.",
+    "enunciado": "¿Qué conclusión lógica se desprende del análisis de las posiciones presentadas en la asamblea escolar?",
+    "opciones": {
+      "A": "La afirmación del estudiante es correcta porque la Constitución prioriza el voto directo de los adultos sobre cualquier otra forma de participación ciudadana.",
+      "B": "El argumento del docente refuta al estudiante al demostrar que los niños son sujetos de derecho y tienen capacidad para participar en procesos democráticos desde edades tempranas.",
+      "C": "Ambas posturas comparten una visión limitada de la ciudadanía, pues sugieren que el poder político debe estar exclusivamente reservado a figuras adultas autoritarias.",
+      "D": "La Constitución Política de 1991 invalida los derechos de participación infantil al enfatizar la necesidad de un desarrollo cognitivo completo antes de cualquier intervención estatal."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es correcta porque el docente cita evidencia constitucional (niños como sujetos de derecho) que contradice directamente la restricción del estudiante. El distractor A falla al afirmar lo opuesto a la realidad legal; C generaliza en exceso sugiriendo que ambos comparten una visión limitada cuando uno está correcto; D invierte la causa-efecto y afirma falsamente que la Constitución invalida los derechos infantiles.",
+    "id": "1e07bd2275",
+    "modulo": "competencias_ciudadanas",
+    "competencia": "Argumentación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 22",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 37",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 43",
+      "Descargue-AQUI-el-marco-de-referencia-Competencias-Ciudadanas-Saber-Pro-1.pdf, p. 32"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:18:34"
+  },
+  {
+    "contexto": "Maria received an email from her bank stating that she needed to update her address because it was not updated in their system. She wanted to know if this information could be used for other purposes, such as receiving official documents or applying for a new job.\n\nDear Maria,\n\nThank you for contacting us regarding your account. As per our records, we recently received an updated residential address for you from the municipal office. This change will reflect on all our files immediately.\n\nPlease note that while this information is primarily for banking services, it can also be shared with authorized government agencies upon request.\n\nBest regards,\nBank Customer Service",
+    "enunciado": "According to the email, how can Maria's new address be used?",
+    "opciones": {
+      "A": "It can only be used for internal banking records and cannot be shared externally.",
+      "B": "It can be shared with any third party without requiring special authorization from the bank.",
+      "C": "It can be used by authorized government agencies when specific requests are made.",
+      "D": "It must be verified personally by Maria before any external agency can receive it."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "The correct answer is C because the text explicitly states that the address 'can also be shared with authorized government agencies upon request.' Option A is false as the text allows sharing, not just internal use. Option B is false because it claims 'any' third party can receive it without authorization, which contradicts the requirement for 'authorized' agencies and 'upon request'. Option D is false because the email does not mention that Maria must personally verify the address; it only states the change has been received from the municipal office.",
+    "id": "eec4ad58f7",
+    "modulo": "ingles",
+    "competencia": "Comprensión de lectura",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 20",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 27",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 21"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:20:40"
+  },
+  {
+    "contexto": "En la última década, el auge de las redes sociales ha redefinido los mecanismos de difusión cultural. Si bien plataformas como Facebook y Twitter permiten una interacción inmediatez con audiencias globales, muchos analistas señalan que esta velocidad genera un fenómeno de fragmentación en el discurso público. La saturación informativa provoca que los usuarios consuman contenidos de manera superficial, priorizando la gratificación emocional inmediata sobre la verificación factual. Como resultado, las discusiones complejas suelen descomponerse en debates polarizados donde predominan estereotipos y afirmaciones sin sustento, dificultando el consenso social. Además, algoritmos diseñados para maximizar el engagement tienden a homogeneizar opiniones dentro de los mismos grupos, creando burbujas que aíslan a las personas de perspectivas divergentes.",
+    "enunciado": "¿Cuál es la consecuencia crítica descrita en el texto sobre cómo afecta la difusión rápida en redes sociales al diálogo social?",
+    "opciones": {
+      "A": "La interacción inmediata con audiencias globales fomenta automáticamente un consenso social robusto gracias a la rapidez de las discusiones.",
+      "B": "La velocidad de difusión impulsa la generación de estereotipos y afirmaciones infundadas que polarizan el debate público.",
+      "C": "Los algoritmos de engagement logran una verificación factual exhaustiva que permite una comprensión profunda de los temas complejos.",
+      "D": "La saturación informativa facilita la conexión con perspectivas divergentes al romper las barreras de aislamiento social."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El texto establece claramente que la velocidad y saturación generan un consumo superficial, lo cual deriva en debates polarizados dominados por estereotipos sin sustento (opción B correcta). La opción A es falsa porque el texto dice lo contrario: dificulta el consenso. La opción C contradice la premisa de que se prioriza la gratificación emocional sobre la verificación factual. La opción D invierte la relación causal, ya que el texto afirma que los algoritmos crean burbujas que aíslan perspectivas divergentes.",
+    "id": "ee005e4ae5",
+    "modulo": "lectura_critica",
+    "competencia": "Reflexiona a partir de un texto y evalúa su contenido",
+    "dificultad": "alta",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:21:18"
+  },
+  {
+    "contexto": "Sarah wanted to visit the museum but realized she had already paid for her ticket yesterday evening at the cinema hall near her home. She felt disappointed because she thought she could still enter the building later today, but the security guard told her that all admission fees must be collected during operating hours only.\n\nRead the situation carefully and answer the question.",
+    "enunciado": "What can we learn about Sarah's ability to enter the museum?",
+    "opciones": {
+      "A": "She is now allowed to enter the museum because she paid for her ticket earlier.",
+      "B": "She cannot enter the museum because she has already paid for a ticket.",
+      "C": "She can enter the museum because payment is required only during operating hours.",
+      "D": "She might still be able to enter if she pays another fee at the entrance."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La respuesta correcta es B porque el guardia explicó que las tarifas deben cobrarse durante la hora de funcionamiento, y como Sarah ya pagó al atardecer (fuera del horario), no puede ingresar. El distractor A es falso porque ignora la restricción temporal del pago. El distractor C contradice el texto al sugerir que el pago solo en horas de operación facilita la entrada, cuando en realidad impide entrar si se paga fuera de hora. El distractor D invierte la lógica causal: pagar otra cuota no soluciona el problema principal de haber pagado ya en horario inapto.",
+    "id": "cc2f345b73",
+    "modulo": "ingles",
+    "competencia": "Uso del lenguaje (gramática y vocabulario)",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 28",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 18",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 22"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:24:21"
+  },
+  {
+    "contexto": "En la última década, Bogotá ha implementado un plan de movilidad sostenible que prioriza el transporte público eléctrico y las ciclovías sobre los vehículos privados. Sin embargo, mientras la contaminación del aire ha disminuido notablemente en el centro histórico, los tiempos de espera en las estaciones de metro se han prolongado hasta dos horas durante los días festivos. Un observador local, al analizar estos datos, concluye que: 'El éxito de la transición ecológica es relativo; aunque hemos logrado reducir drásticamente las emisiones de gases de efecto invernadero, el acceso equitativo al sistema de transporte público sigue siendo un desafío pendiente en nuestra ciudad'.",
+    "enunciado": "Según el texto, ¿cuál es la relación entre los avances ambientales y los problemas de accesibilidad en el plan de movilidad de Bogotá?",
+    "opciones": {
+      "A": "El éxito ambiental de la ciudad ha eliminado completamente las dificultades para llegar al transporte público.",
+      "B": "La reducción de la contaminación ha traído como consecuencia directa una mejora en los tiempos de viaje a través del metro.",
+      "C": "Los beneficios ecológicos obtenidos no han logrado compensar las dificultades persistentes que enfrenta el acceso al transporte.",
+      "D": "El aumento drástico de los tiempos de espera ha provocado un retroceso en la reducción de las emisiones de gases de efecto invernadero."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La opción C es correcta porque refleja la contradicción señalada por el observador entre el éxito ambiental y los problemas de acceso. El distractor A es falso porque el texto menciona reducciones, no eliminación completa de dificultades. El distractor B invierte la relación causal al atribuir a la contaminación un impacto positivo en los tiempos, cuando el texto dice lo contrario. El distractor D confunde la secuencia temporal y las relaciones, sugiriendo que el aumento de esperas causó el retroceso ambiental, mientras que el texto presenta ambos hechos como observaciones simultáneas.",
+    "id": "beadf95039",
+    "modulo": "lectura_critica",
+    "competencia": "Identifica y entiende los contenidos locales que conforman un texto",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:24:57"
+  },
+  {
+    "contexto": "En la actualidad, la urbanización descontrolada ha transformado radicalmente el paisaje de muchas ciudades costeras colombianas. Este fenómeno no solo implica la construcción masiva de edificios y la pavimentación de terrenos, sino que también altera los ciclos hidrológicos naturales al impermeabilizar grandes extensiones del suelo. Como consecuencia directa de este cambio en la cobertura territorial, el agua de lluvia corre con mayor rapidez hacia las cañerías principales, evitando infiltrarse gradualmente hacia las capas subterráneas que recargan los acuíferos locales. El resultado es una acumulación desproporcionada de volumen de agua en drenajes y canales diseñados para eventos extremos poco frecuentes, lo que eleva significativamente el riesgo de inundaciones durante la temporada de lluvias.",
+    "enunciado": "¿Cuál es la relación causal que establece el texto entre la urbanización descontrolada y el aumento del riesgo de inundaciones?",
+    "opciones": {
+      "A": "La impermeabilización del suelo impide que el agua infiltre, saturando rápidamente los drenajes existentes.",
+      "B": "Las ciudades costeras han perdido sus acuíferos naturales debido a la construcción masiva de edificios sobre zonas húmedas.",
+      "C": "El aumento de la población habitante ha generado un exceso de residuos sólidos que obstruyen los canales principales del sistema de alcantarillado.",
+      "D": "La pavimentación de terrenos ha reducido el volumen total de agua disponible, provocando escasez hídrica en la temporada seca."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El texto establece que la urbanización impermeabiliza el suelo, lo que impide la infiltración gradual hacia los acuíferos y hace que el agua corra rápidamente saturando los drenajes. La opción A resume correctamente este vínculo causal.\nLa opción B es falsa porque el texto menciona solo la reducción de la recarga de acuíferos, no su desaparición total ni su ubicación en zonas húmedas.\nLa opción C introduce una causa (residuos sólidos) que no aparece en el texto como fuente del problema descrito.\nLa opción D invierte la relación causal; el texto indica escasez de infiltración y exceso de agua en drenajes, no reducción del volumen total disponible.",
+    "id": "a53af772d0",
+    "modulo": "lectura_critica",
+    "competencia": "Comprende cómo se articulan las partes de un texto para darle un sentido global",
+    "dificultad": "alta",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:26:39"
+  },
+  {
+    "contexto": "Maria has received a new job offer from a large company in Bogotá. The letter is formal and contains specific details about the starting date, the required documents, and the benefits she will receive. In the first paragraph, it states that the contract begins on Monday of next week. It also mentions that all necessary paperwork must be submitted by Friday to avoid any delays. Furthermore, the company offers a health insurance plan that includes family coverage.",
+    "enunciado": "According to the job offer letter, which of the following statements about Maria's new position is correct?",
+    "opciones": {
+      "A": "She must submit all her documents before Friday to prevent delays.",
+      "B": "The company does not provide any health insurance benefits.",
+      "C": "Her contract will start on a date in the middle of next month.",
+      "D": "All necessary paperwork can be submitted by Monday without issues."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque el texto indica explícitamente que los documentos deben presentarse antes del viernes para evitar demoras. La opción B es falsa al contradecir la mención de un plan de seguros médicos con cobertura familiar. La opción C invierte la relación temporal, ya que el contrato comienza el lunes de la semana próxima, no en medio del mes. La opción D confunde los días mencionados, sugiriendo que el lunes es el límite en lugar del viernes.",
+    "id": "075f78dc44",
+    "modulo": "ingles",
+    "competencia": "Comprensión de lectura",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 20",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 27",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 21"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:27:33"
+  },
+  {
+    "contexto": "El desarrollo sostenible es un concepto complejo que integra dimensiones económicas, sociales y ambientales. Algunos expertos argumentan que la reducción del consumo privado es vital para mitigar el cambio climático. Sin embargo, otros señalan que si las empresas industriales no adoptan tecnologías limpias, ningún esfuerzo individual será efectivo. Por tanto, la sostenibilidad requiere una transformación estructural donde la responsabilidad corporativa sea el motor principal, complementando gradualmente los cambios en hábitos personales.",
+    "enunciado": "¿Cuál es la relación lógica entre el consumo privado y las transformaciones estructurales según el texto?",
+    "opciones": {
+      "A": "El aumento del consumo privado puede compensar parcialmente la falta de tecnología limpia en las empresas.",
+      "B": "La transformación estructural corporativa debe preceder e impulsar a los cambios en los hábitos personales para lograr la sostenibilidad.",
+      "C": "Los hábitos personales son más efectivos que la tecnología industrial para mitigar el cambio climático.",
+      "D": "Es imposible lograr la sostenibilidad si no se reduce drásticamente el consumo privado de todo el mundo."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es correcta porque resume la relación causal planteada: la transformación corporativa es el motor principal que permite que los cambios personales sean efectivos. El distractor A es falso porque el texto sugiere lo contrario, indicando que sin tecnología limpia, el consumo privado no sirve. El distractor C contradice el texto al atribuir mayor eficacia a lo personal frente a lo estructural. El distractor D generaliza en exceso; el texto niega la imposibilidad total si se actúa, aunque prioriza la acción corporativa.",
+    "id": "6888812b4f",
+    "modulo": "lectura_critica",
+    "competencia": "Reflexiona a partir de un texto y evalúa su contenido",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 39",
+      "guia-orientacion-modulos-genericos-saber-pro-2026-2.pdf, p. 33",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 41",
+      "Descargue-AQUI-el-marco-de-referencia-Lectura-Critica-Saber-11.°-Saber-TyT-y-Saber-Pro-2021.pdf, p. 6"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:28:08"
+  },
+  {
+    "contexto": "Last week, the library hosted a workshop on digital safety for teenagers. During the session, the instructor emphasized that many online platforms are designed to collect personal data from users who have not yet reached the age of majority. She explained that without parental consent, these services cannot legally store sensitive information like addresses or school names. Consequently, parents must review their children's privacy settings before allowing them to join these communities.",
+    "enunciado": "According to the workshop, what is required for teenagers to use certain online platforms?",
+    "opciones": {
+      "A": "They need a credit card to create an account on any social media site.",
+      "B": "They must have their parents' permission to share personal details online.",
+      "C": "They are allowed to join if they can prove they are over eighteen years old.",
+      "D": "They only require a school ID card for verification purposes."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es correcta porque el texto indica que sin consentimiento parental no se puede almacenar información sensible y que los padres deben revisar la privacidad antes de permitir el acceso. La A falla al mencionar una tarjeta de crédito, algo no citado como requisito. La C falla al sugerir que solo sea necesario ser mayor de edad, cuando el texto aclara que el problema es para quienes NO han alcanzado esa mayoría. La D falla al hablar de identificación escolar como único requisito, ignorando la necesidad del consentimiento parental mencionada explícitamente.",
+    "id": "834259d0ad",
+    "modulo": "ingles",
+    "competencia": "Uso del lenguaje (gramática y vocabulario)",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 28",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 18",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 22"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:29:03"
+  },
+  {
+    "contexto": "Maria wanted to buy a new bike for her son. She read a short advertisement in a local newspaper. The ad said: 'New family bikes available today! Buy one now and get a free helmet pack with every purchase. Visit our store to see them.' Maria went to the store, looked at several bicycles, and decided to buy one that day.",
+    "enunciado": "According to the advertisement, what did Maria receive when she bought a bike?",
+    "opciones": {
+      "A": "She received a free helmet pack as part of her purchase.",
+      "B": "She received a discount on all other items in the store.",
+      "C": "She received a gift card for next month's shopping.",
+      "D": "She received a brochure with instructions on how to ride."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque el texto menciona explícitamente 'get a free helmet pack with every purchase'. El distractor B es falso porque el anuncio no menciona descuentos en otros artículos. El distractor C es incorrecto ya que no se habla de tarjetas de regalo ni fechas futuras. El distractor D falla porque, aunque podría haberse entregado una brochure, el texto solo confirma la entrega del casco como beneficio directo por la compra.",
+    "id": "26fc28897e",
+    "modulo": "ingles",
+    "competencia": "Comprensión de lectura",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 20",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 27",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 21"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:30:43"
+  },
+  {
+    "contexto": "Una empresa fabrica dos tipos de muebles: sillas y mesas. En el año pasado, la producción de sillas fue de 450 unidades y la de mesas de 300 unidades. Este año, la producción de sillas aumentó un 10 % respecto al año pasado, mientras que la producción de mesas disminuyó un 12 %.",
+    "enunciado": "¿Cuál es la variación porcentual total en la cantidad de muebles fabricados desde el año pasado hasta este año?",
+    "opciones": {
+      "A": "-534,0 %",
+      "B": "1,2 %",
+      "C": "40,5 %",
+      "D": "-58,8 %"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Primero, se calcula la producción actual de sillas sumando el aumento del 10 % al valor anterior. Luego, se calcula la producción actual de mesas restando el 12 % del valor anterior. Se suma ambas producciones actuales para obtener el total actual. Después, se resta el total anterior (suma de las producciones previas) para obtener el cambio absoluto. Finalmente, este cambio se divide entre el total anterior y se multiplica por 100. Cálculo: ((450 + (450 * 10 / 100) + 300 - (300 * 12 / 100)) - (450 + 300)) / ((450 + 300)) * 100 = 1,2 %. A (-534,0 %): Olvidar convertir los porcentajes a decimales en la variación absoluta. C (40,5 %): Calcular la variación de cada tipo y promediarla. D (-58,8 %): Usar el valor total anterior en lugar de las partes para calcular la variación final.",
+    "id": "edca91e566",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Interpretación y representación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 34",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 5"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "sillas_anterior": 450.0,
+        "mesas_anterior": 300.0,
+        "porcentaje_aumento_sillas": 10.0,
+        "porcentaje_disminucion_mesas": 12.0
+      },
+      "formula_correcta": "((sillas_anterior + (sillas_anterior * porcentaje_aumento_sillas / 100) + mesas_anterior - (mesas_anterior * porcentaje_disminucion_mesas / 100)) - (sillas_anterior + mesas_anterior)) / ((sillas_anterior + mesas_anterior)) * 100",
+      "distractores": [
+        {
+          "error": "Calcular la variación de cada tipo y promediarla",
+          "formula": "((sillas_anterior * porcentaje_aumento_sillas / 100 + mesas_anterior * porcentaje_disminucion_mesas / 100) / 2)"
+        },
+        {
+          "error": "Olvidar convertir los porcentajes a decimales en la variación absoluta",
+          "formula": "((sillas_anterior * (porcentaje_aumento_sillas / 100) + mesas_anterior - (mesas_anterior * porcentaje_disminucion_mesas)) - (sillas_anterior + mesas_anterior)) / ((sillas_anterior + mesas_anterior)) * 100"
+        },
+        {
+          "error": "Usar el valor total anterior en lugar de las partes para calcular la variación final",
+          "formula": "((sillas_anterior + (sillas_anterior * porcentaje_aumento_sillas / 100) + mesas_anterior - (mesas_anterior * porcentaje_disminucion_mesas / 100)) - (sillas_anterior + sillas_anterior + mesas_anterior)) / ((sillas_anterior + mesas_anterior)) * 100"
+        }
+      ],
+      "unidad": "%",
+      "valores": {
+        "correcta": 1.2,
+        "d1": 40.5,
+        "d2": -534.0,
+        "d3": -58.8
+      }
+    },
+    "creada": "2026-12-02T23:31:38"
+  },
+  {
+    "contexto": "Last week, Maria attended an English class where the teacher explained different ways to talk about past events. During one activity, she read a short story about her grandmother's trip. The text said, 'My grandmother visited our city in July last year and stayed at the hotel for three days.' Later, Maria was asked by her friend to describe when her grandmother will travel to Spain next summer. Maria thought carefully before answering.\n\n\"She _____ (go) to Spain next summer,\" Maria said to her friend.",
+    "enunciado": "Which verb form correctly completes Maria's sentence about her grandmother's future trip?",
+    "opciones": {
+      "A": "will go",
+      "B": "is going",
+      "C": "goes",
+      "D": "has gone"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es correcta porque la frase refiere a un evento futuro ('next summer'), requiriendo un tiempo verbal que exprese esa acción pendiente. El contexto de Maria usando el futuro para describir viajes futuros justifica este uso.\n\nEl distractor B ('is going') implica una acción en progreso ahora, lo cual contradice 'next summer'.\nEl distractor C ('goes') es presente simple, usado para hábitos o verdades generales, no para planes futuros específicos sin marcadores como 'will' o 'going to'.\nEl distractor D ('has gone') es presente perfecto, indicando que la acción ya ocurrió con retorno o consecuencias actuales, incompatible con un futuro próximo.",
+    "id": "510b6a6502",
+    "modulo": "ingles",
+    "competencia": "Uso del lenguaje (gramática y vocabulario)",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 28",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 18",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Modulo-Ingles.pdf, p. 22"
+    ],
+    "origen": "generada",
+    "calculo": null,
+    "creada": "2026-12-02T23:32:27"
+  },
+  {
+    "contexto": "Un proyecto de construcción tiene un presupuesto inicial de $8.500.000. El contrato establece que se aplicará un aumento del 4% por retrasos y se descontará un 12% para la reserva de materiales.",
+    "enunciado": "¿Cuál será el costo final a pagar en el proyecto?",
+    "opciones": {
+      "A": "$7.180.800",
+      "B": "$9.287.587",
+      "C": "$7.779.200",
+      "D": "$9.860.000"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Primero se calcula el monto del aumento aplicando el porcentaje al presupuesto inicial. Luego, se aplica el descuento a ese nuevo monto intermedio para obtener el costo final. Cálculo: (8.500.000 * (1 + 4 / 100)) * (1 - 12 / 100) = $7.779.200. A ($7.180.800): Restar el aumento antes de aplicar el descuento. B ($9.287.587): Dividir entre los porcentajes en lugar de multiplicar por (1 +/- p). D ($9.860.000): Aplicar los porcentajes sobre el valor base sin encadenar.",
+    "id": "ab1b5a0dcb",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Formulación y ejecución",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 31",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "presupuesto_inicial": 8500000.0,
+        "porcentaje_aumento": 4.0,
+        "porcentaje_descuento": 12.0
+      },
+      "formula_correcta": "(presupuesto_inicial * (1 + porcentaje_aumento / 100)) * (1 - porcentaje_descuento / 100)",
+      "distractores": [
+        {
+          "error": "Aplicar los porcentajes sobre el valor base sin encadenar",
+          "formula": "(presupuesto_inicial * (1 + porcentaje_aumento / 100)) + (presupuesto_inicial * (porcentaje_descuento / 100))"
+        },
+        {
+          "error": "Restar el aumento antes de aplicar el descuento",
+          "formula": "(presupuesto_inicial - presupuesto_inicial * porcentaje_aumento / 100) * (1 - porcentaje_descuento / 100)"
+        },
+        {
+          "error": "Dividir entre los porcentajes en lugar de multiplicar por (1 +/- p)",
+          "formula": "(presupuesto_inicial / (1 + porcentaje_aumento / 100)) / (1 - porcentaje_descuento / 100)"
+        }
+      ],
+      "unidad": "$",
+      "valores": {
+        "correcta": 7779200.0,
+        "d1": 9860000.0,
+        "d2": 7180800.0,
+        "d3": 9287587.412587412
+      }
+    },
+    "creada": "2026-12-02T23:33:28"
+  },
+  {
+    "contexto": "Un estudiante afirma: 'Si compro dos entradas a un evento y me dan un 20 % de descuento por comprarlo, pagaré exactamente $16.000'. El precio base de una entrada es $10.500.",
+    "enunciado": "¿Cuál debe ser el precio base de una entrada para que la afirmación del estudiante sea verdadera?",
+    "opciones": {
+      "A": "$15.980",
+      "B": "$16.020",
+      "C": "$20.000",
+      "D": "$80.000"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La afirmación del estudiante es verdadera cuando el precio final ($16.000) corresponde al 80 % (100 % menos el 20 %) del precio base. Por lo tanto, se debe dividir el precio final entre (1 - el porcentaje de descuento expresado como decimal). Cálculo: 16.000 / (1 - 20 / 100) = $20.000. A ($15.980): Restar el descuento directamente al precio final sin ajustar por la tasa. B ($16.020): Asumir que el precio base es igual al precio final más una resta simple, sin calcular la proporción inversa. D ($80.000): Dividir entre el porcentaje de descuento en lugar del resto del 100 %.",
+    "id": "7deca9251c",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Argumentación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "precio_estudiante": 16000.0,
+        "descuento": 20.0
+      },
+      "formula_correcta": "precio_estudiante / (1 - descuento / 100)",
+      "distractores": [
+        {
+          "error": "Restar el descuento directamente al precio final sin ajustar por la tasa",
+          "formula": "precio_estudiante - descuento"
+        },
+        {
+          "error": "Dividir entre el porcentaje de descuento en lugar del resto del 100 %",
+          "formula": "precio_estudiante / (descuento / 100)"
+        },
+        {
+          "error": "Asumir que el precio base es igual al precio final más una resta simple, sin calcular la proporción inversa",
+          "formula": "precio_estudiante + descuento"
+        }
+      ],
+      "unidad": "$",
+      "valores": {
+        "correcta": 20000.0,
+        "d1": 15980.0,
+        "d2": 80000.0,
+        "d3": 16020.0
+      }
+    },
+    "creada": "2026-12-02T23:40:40"
+  },
+  {
+    "contexto": "En un proyecto de limpieza urbana, se asignaron 200 trabajadores para recolectar escombros. Se sabe que cada trabajador puede recolectar 15 kg de material por hora.",
+    "enunciado": "¿Cuántos kilogramos recolectará el grupo completo en una hora?",
+    "opciones": {
+      "A": "185 kg",
+      "B": "300.000 kg",
+      "C": "0 kg",
+      "D": "3.000 kg"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Para encontrar el total recolectado, se debe multiplicar la cantidad de trabajadores por la capacidad individual de recolección. Cálculo: 200 * 15 = 3.000 kg. A (185 kg): Restar el peso del número de personas. B (300.000 kg): Multiplicar por 100 incorrectamente. C (0 kg): Dividir entre dos valores (confusión con promedios).",
+    "id": "0db1750d0d",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Interpretación y representación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 34",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 5"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "trabajadores": 200.0,
+        "peso_por_trabajador": 15.0
+      },
+      "formula_correcta": "trabajadores * peso_por_trabajador",
+      "distractores": [
+        {
+          "error": "Restar el peso del número de personas",
+          "formula": "trabajadores - peso_por_trabajador"
+        },
+        {
+          "error": "Dividir entre dos valores (confusión con promedios)",
+          "formula": "peso_por_trabajador / trabajadores"
+        },
+        {
+          "error": "Multiplicar por 100 incorrectamente",
+          "formula": "trabajadores * peso_por_trabajador * 100"
+        }
+      ],
+      "unidad": "kg",
+      "decimales": 0,
+      "valores": {
+        "correcta": 3000.0,
+        "d1": 185.0,
+        "d2": 0.075,
+        "d3": 300000.0
+      }
+    },
+    "creada": "2026-12-02T23:53:09"
+  },
+  {
+    "contexto": "Un contratista necesita reparar dos tipos de estructuras: una estructura principal que cuesta $3.500.000 y una secundaria que cuesta $1.800.000. El presupuesto para la reparación de la estructura principal debe ser el 25 % del costo total de ambas.",
+    "enunciado": "¿Cuánto dinero se destina específicamente a la reparación de la estructura principal según el presupuesto descrito?",
+    "opciones": {
+      "A": "$4.850.000",
+      "B": "$1.325.000",
+      "C": "$875.000",
+      "D": "$3.975.000"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Primero se calcula el costo total sumando los costos de ambas estructuras. Luego, este monto total se multiplica por la fracción correspondiente al 25 % para obtener el valor destinado a la estructura principal. Cálculo: ((3.500.000 + 1.800.000) * 25) / 100 = $1.325.000. A ($4.850.000): Aplicar el porcentaje sobre la secundaria en vez del total. C ($875.000): Olvidar sumar las dos estructuras y aplicar solo al principal. D ($3.975.000): Usar una proporción incorrecta (por ejemplo, como si fuera un descuento del total).",
+    "id": "675cad9db9",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Formulación y ejecución",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 31",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "costo_principal": 3500000.0,
+        "costo_secundaria": 1800000.0,
+        "porcentaje_destino": 25.0
+      },
+      "formula_correcta": "((costo_principal + costo_secundaria) * porcentaje_destino) / 100",
+      "distractores": [
+        {
+          "error": "Olvidar sumar las dos estructuras y aplicar solo al principal",
+          "formula": "costo_principal * porcentaje_destino / 100"
+        },
+        {
+          "error": "Aplicar el porcentaje sobre la secundaria en vez del total",
+          "formula": "(costo_secundaria + costo_principal) - (costo_secundaria * porcentaje_destino / 100)"
+        },
+        {
+          "error": "Usar una proporción incorrecta (por ejemplo, como si fuera un descuento del total)",
+          "formula": "(costo_principal + costo_secundaria) * (1 - porcentaje_destino / 100)"
+        }
+      ],
+      "unidad": "$",
+      "decimales": 0,
+      "valores": {
+        "correcta": 1325000.0,
+        "d1": 875000.0,
+        "d2": 4850000.0,
+        "d3": 3975000.0
+      }
+    },
+    "creada": "2026-12-02T23:54:30"
+  },
+  {
+    "contexto": "Una empresa de transporte tiene un presupuesto anual de $180.000 para mantenimiento de flota. El año pasado gastó $45.000 en reparación de motores y $30.000 en cambio de neumáticos. El resto del dinero se destinó a la lubricación de frenos.",
+    "enunciado": "¿Cuánto porcentual representó el gasto total en reparación de motores y cambio de neumáticos con respecto al presupuesto anual?",
+    "opciones": {
+      "A": "41,67 %",
+      "B": "240,00 %",
+      "C": "0,42 %",
+      "D": "25,00 %"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Primero se debe sumar el gasto en reparación de motores y cambio de neumáticos. Luego, ese total se divide entre el presupuesto anual y se multiplica por 100 para obtener el porcentaje. Cálculo: (45.000 + 30.000) / 180.000 * 100 = 41,67 %. B (240,00 %): Invertir el denominador. C (0,42 %): Olvidar multiplicar por 100 (dar decimal). D (25,00 %): Usar solo uno de los gastos como numerador.",
+    "id": "f49a0884bb",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Interpretación y representación",
+    "dificultad": "media",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 34",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 5"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "presupuesto_anual": 180000.0,
+        "reparacion_motores": 45000.0,
+        "cambio_neumaticos": 30000.0
+      },
+      "formula_correcta": "(reparacion_motores + cambio_neumaticos) / presupuesto_anual * 100",
+      "distractores": [
+        {
+          "error": "Usar solo uno de los gastos como numerador",
+          "formula": "reparacion_motores / presupuesto_anual * 100"
+        },
+        {
+          "error": "Olvidar multiplicar por 100 (dar decimal)",
+          "formula": "(reparacion_motores + cambio_neumaticos) / presupuesto_anual"
+        },
+        {
+          "error": "Invertir el denominador",
+          "formula": "presupuesto_anual * 100 / (reparacion_motores + cambio_neumaticos)"
+        }
+      ],
+      "unidad": "%",
+      "decimales": 2,
+      "valores": {
+        "correcta": 41.66666666666667,
+        "d1": 25.0,
+        "d2": 0.4166666666666667,
+        "d3": 240.0
+      }
+    },
+    "creada": "2026-12-02T23:57:21"
+  },
+  {
+    "contexto": "Un estudiante afirma que para ahorrar lo suficiente para su viaje de $80.000.000, debe trabajar durante 4 años si gana un salario mensual promedio de $2.500.000 y ahorra exactamente el 60% de sus ingresos cada mes.",
+    "enunciado": "¿Cuántos meses de trabajo necesita el estudiante para reunir la cantidad total del viaje?",
+    "opciones": {
+      "A": "32 meses",
+      "B": "53 meses",
+      "C": "1 meses",
+      "D": "640 meses"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Primero se calcula la cantidad mensual de ahorro multiplicando el salario por el porcentaje de ahorro. Luego, se divide el monto total del viaje entre esa cantidad mensual para obtener el número de meses necesario. Cálculo: 80.000.000 / (2.500.000 * 60 / 100) = 53 meses. A (32 meses): Usar el salario completo en lugar del ahorro al calcular la duración. C (1 meses): Olvidar convertir el porcentaje a decimal antes de multiplicar. D (640 meses): Dividir entre la cantidad total en lugar de la mensual, confundiendo años con meses.",
+    "id": "031b613980",
+    "modulo": "razonamiento_cuantitativo",
+    "competencia": "Argumentación",
+    "dificultad": "baja",
+    "fuentes": [
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 29",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 25",
+      "Descargue-AQUI-el-marco-de-referencia-Razonamiento-Cuantitativo-Saber-Pro.pdf, p. 24"
+    ],
+    "origen": "generada",
+    "calculo": {
+      "variables": {
+        "montaje_viaje": 80000000.0,
+        "salario_mensual": 2500000.0,
+        "porcentaje_ahorro": 60.0
+      },
+      "formula_correcta": "montaje_viaje / (salario_mensual * porcentaje_ahorro / 100)",
+      "distractores": [
+        {
+          "error": "Olvidar convertir el porcentaje a decimal antes de multiplicar",
+          "formula": "montaje_viaje / (salario_mensual * porcentaje_ahorro)"
+        },
+        {
+          "error": "Dividir entre la cantidad total en lugar de la mensual, confundiendo años con meses",
+          "formula": "montaje_viaje / (salario_mensual * porcentaje_ahorro / 100 / 12)"
+        },
+        {
+          "error": "Usar el salario completo en lugar del ahorro al calcular la duración",
+          "formula": "montaje_viaje / salario_mensual"
+        }
+      ],
+      "unidad": "meses",
+      "decimales": 0,
+      "valores": {
+        "correcta": 53.333333333333336,
+        "d1": 0.5333333333333333,
+        "d2": 640.0,
+        "d3": 32.0
+      }
+    },
+    "creada": "2026-12-03T00:00:16"
+  }
+]

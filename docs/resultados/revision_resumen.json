@@ -1,0 +1,48 @@
+{
+  "lectura_critica": {
+    "revisadas": 11,
+    "clave_correcta": 11,
+    "clave_incorrecta": 0,
+    "clave_dudosa": 0,
+    "pct_clave_correcta": 1.0,
+    "pct_pertinente": 0.545,
+    "calidad_promedio": 3.45
+  },
+  "total": {
+    "revisadas": 33,
+    "clave_correcta": 28,
+    "clave_incorrecta": 2,
+    "clave_dudosa": 3,
+    "pct_clave_correcta": 0.848,
+    "pct_pertinente": 0.606,
+    "calidad_promedio": 3.15,
+    "en_banco": 33
+  },
+  "razonamiento_cuantitativo": {
+    "revisadas": 10,
+    "clave_correcta": 7,
+    "clave_incorrecta": 1,
+    "clave_dudosa": 2,
+    "pct_clave_correcta": 0.7,
+    "pct_pertinente": 0.4,
+    "calidad_promedio": 2.6
+  },
+  "competencias_ciudadanas": {
+    "revisadas": 6,
+    "clave_correcta": 6,
+    "clave_incorrecta": 0,
+    "clave_dudosa": 0,
+    "pct_clave_correcta": 1.0,
+    "pct_pertinente": 1.0,
+    "calidad_promedio": 4.0
+  },
+  "ingles": {
+    "revisadas": 6,
+    "clave_correcta": 4,
+    "clave_incorrecta": 1,
+    "clave_dudosa": 1,
+    "pct_clave_correcta": 0.667,
+    "pct_pertinente": 0.667,
+    "calidad_promedio": 2.67
+  }
+}

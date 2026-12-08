@@ -1,0 +1,54 @@
+{
+  "por_modulo": {
+    "competencias_ciudadanas": {
+      "con_rag": {
+        "n": 25,
+        "aciertos": 22,
+        "exactitud": 0.88,
+        "segundos_promedio": 17.1
+      },
+      "sin_rag": {
+        "n": 25,
+        "aciertos": 23,
+        "exactitud": 0.92,
+        "segundos_promedio": 8.9
+      }
+    },
+    "lectura_critica": {
+      "con_rag": {
+        "n": 24,
+        "aciertos": 19,
+        "exactitud": 0.792,
+        "segundos_promedio": 21.6
+      },
+      "sin_rag": {
+        "n": 24,
+        "aciertos": 19,
+        "exactitud": 0.792,
+        "segundos_promedio": 12.0
+      }
+    },
+    "total": {
+      "con_rag": {
+        "n": 49,
+        "aciertos": 41,
+        "exactitud": 0.837,
+        "segundos_promedio": 19.3
+      },
+      "sin_rag": {
+        "n": 49,
+        "aciertos": 42,
+        "exactitud": 0.857,
+        "segundos_promedio": 10.4
+      }
+    }
+  },
+  "pares_completos": 49,
+  "solo_sin_rag": 2,
+  "solo_con_rag": 1,
+  "mcnemar_p": 1.0,
+  "modelo": "qwen3.5:4b",
+  "embeddings": "bge-m3",
+  "top_k": 4,
+  "fecha": "2026-12-06T17:51:53"
+}

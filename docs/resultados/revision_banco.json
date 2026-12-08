@@ -1,0 +1,233 @@
+{
+  "e489dbbdbe": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "las otras respuestas son faciles de categorizar como malas.",
+    "fecha": "2026-12-06T17:34:11"
+  },
+  "bfdde7aba1": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "la tercera opcion no es coherente.",
+    "fecha": "2026-12-06T17:37:44"
+  },
+  "93da490836": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "",
+    "fecha": "2026-12-06T17:39:17"
+  },
+  "27cf7d7a2d": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 4,
+    "comentario": "ciencias sociales",
+    "fecha": "2026-12-06T17:40:41"
+  },
+  "281ee2be2a": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 5,
+    "comentario": "",
+    "fecha": "2026-12-06T17:44:45"
+  },
+  "fd9f4f9fc1": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "",
+    "fecha": "2026-12-06T17:45:39"
+  },
+  "d00c919d12": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "",
+    "fecha": "2026-12-06T17:46:06"
+  },
+  "7338249322": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "",
+    "fecha": "2026-12-06T17:47:11"
+  },
+  "ca401c87fd": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 5,
+    "comentario": "",
+    "fecha": "2026-12-06T17:47:56"
+  },
+  "201fefc243": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "",
+    "fecha": "2026-12-06T17:48:48"
+  },
+  "a216331954": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "",
+    "fecha": "2026-12-06T17:49:58"
+  },
+  "c42f2a95f7": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "",
+    "fecha": "2026-12-06T17:51:39"
+  },
+  "2274233ed6": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 5,
+    "comentario": "",
+    "fecha": "2026-12-06T18:02:20"
+  },
+  "22520def32": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "",
+    "fecha": "2026-12-06T22:08:49"
+  },
+  "866ef8b5f4": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "Aunque la lógica entre el texto y la clave C es válida, el ítem evalúa recuperación literal (competencia 1) y no la articulación global del texto, ya que la respuesta copia textualmente el cierre del párrafo y permite acertar por simple emparejamiento visual. Además, presenta errores gramaticales evidentes tanto en el estímulo (\"ha resultando\") como en la clave (\"La incentivar...\"), y sus distractores A y B son negaciones frontales poco plausibles para el estándar de Saber Pro.",
+    "fecha": "2026-12-06T22:13:37"
+  },
+  "1e07bd2275": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "El ítem sí evalúa la competencia de Argumentación en Competencias Ciudadanas al pedir identificar cómo una intervención refuta a otra mediante un fundamento normativo (Art. 44 de la Constitución), y su dificultad baja es coherente con el nivel de inferencia requerido. Sin embargo, baja de puntaje porque la clave B parafrasea casi literalmente el cierre de la intervención del docente y los distractores carecen de plausibilidad real en un contexto cívico (especialmente C y D, que distorsionan absurdamente las posturas), lo que hace que la respuesta correcta sea demasiado obvia sin necesidad de un análisis argumentativo riguroso.",
+    "fecha": "2026-12-06T22:14:06"
+  },
+  "eec4ad58f7": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "El ítem cumple con evaluar la comprensión de lectura literal en inglés (nivel bajo / A2–B1 del MCER) y la clave C es inequívocamente correcta. No obstante, presenta una inconsistencia narrativa en el estímulo (la introducción dice que el banco le pidió actualizar su dirección, mientras que el correo indica que el banco ya recibió el cambio desde la oficina municipal) y la clave repite casi palabra por palabra el cierre del texto (\"shared with authorized government agencies upon request\"), lo que reduce el ejercicio a un simple emparejamiento léxico en lugar de una paráfrasis genuina propia de Saber Pro.",
+    "fecha": "2026-12-06T22:14:30"
+  },
+  "ee005e4ae5": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "Aunque la clave B es correcta respecto al contenido del párrafo, el ítem falla por completo en alinear la competencia y la dificultad declaradas: pretende evaluar lectura crítica evaluativa (\"Reflexiona a partir de un texto y evalúa su contenido\") en nivel alto, pero en realidad pide identificar una consecuencia explícita y literal del texto (competencia 1, dificultad baja). Además, contiene un error gramatical en la primera línea (\"una interacción inmediatez\"), la clave repite de forma casi textual el estímulo (\"debates polarizados donde predominan estereotipos y afirmaciones sin sustento\") y todos los distractores (A, C y D) son inversiones burdas y antónimos directos del párrafo que se descartan sin ningún esfuerzo analítico.",
+    "fecha": "2026-12-06T22:14:53"
+  },
+  "cc2f345b73": {
+    "clave": "no",
+    "pertinente": "no",
+    "calidad": 1,
+    "comentario": "El ítem es completamente disfuncional tanto en su diseño pedagógico como en su lógica interna: declara evaluar \"Uso del lenguaje (gramática y vocabulario)\" (que en Saber Pro corresponde a completar textos con palabras faltantes o identificar avisos), pero formula una pregunta de comprensión de lectura. Además, la historia carece de sentido lógico (dice que pagó la boleta del museo \"en la sala de cine\" y que no puede entrar \"porque ya pagó\"), haciendo que la clave marcada B (\"no puede entrar porque ya pagó un boleto\") sea un disparate y que la opción D (\"podría entrar si paga otra tarifa en la entrada\") sea de hecho más razonable dentro de la absurda premisa del guardia.",
+    "fecha": "2026-12-06T22:15:23"
+  },
+  "beadf95039": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "El ítem sí evalúa la identificación y comprensión de contenidos locales mediante una paráfrasis aceptable en la clave C (que sintetiza el contraste señalado por el observador con el conector concesivo \"aunque\"). Sin embargo, pierde calidad por contener una imprecisión fáctica evidente en el estímulo (menciona esperas en \"estaciones de metro\" en Bogotá hace una década, cuando dicho sistema no existía) y porque los distractores A, B y D son contradicciones directas o inversiones causales tan obvias que un estudiante puede descartarlos por simple sentido común sin analizar a fondo el texto.",
+    "fecha": "2026-12-06T22:15:46"
+  },
+  "a53af772d0": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "Aunque el texto está bien redactado y la clave A sintetiza con precisión la cadena causal descrita, el ítem evalúa la recuperación de información explícita a nivel local (competencia 1) y no la articulación global de las partes de un texto, mucho menos en nivel de dificultad alta. Además, los distractores B, C y D recurren a información no mencionada o a inversiones obvias (como confundir inundaciones en lluvia con escasez en temporada seca), lo que hace que la respuesta correcta sea demasiado evidente y reduzca el poder discriminante de la pregunta.",
+    "fecha": "2026-12-06T22:16:13"
+  },
+  "075f78dc44": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 4,
+    "comentario": "El ítem cumple adecuadamente con evaluar la comprensión de lectura literal en inglés de nivel bajo (Parte 4 o 5 de Saber Pro), con un texto claro, bien estructurado y sin errores gramaticales. La clave A parafrasea correctamente la información del estímulo (\"submitted by Friday to avoid any delays\" → \"submit all her documents before Friday to prevent delays\"), y el distractor D aprovecha bien la confusión entre los dos días mencionados en el texto (lunes y viernes), aunque los distractores B y C siguen siendo negaciones o cambios algo evidentes.",
+    "fecha": "2026-12-06T22:17:09"
+  },
+  "6888812b4f": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "Aunque el texto es coherente y la clave B sintetiza bien la conclusión del párrafo (que la transformación estructural corporativa es el eje principal frente al cambio de hábitos individuales), el ítem evalúa comprensión local o articulación de premisas (competencias 1 y 2) y no la reflexión crítica ni la evaluación externa del contenido del texto. Asimismo, los distractores A, C y D son contradicciones directas o absolutos extremos (\"todo el mundo\") fáciles de descartar sin un esfuerzo inferencial profundo.",
+    "fecha": "2026-12-06T22:17:31"
+  },
+  "834259d0ad": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "Aunque el párrafo en inglés está bien redactado y la clave B parafrasea correctamente el requisito del consentimiento parental (\"without parental consent\" → \"must have their parents' permission\"), el ítem está etiquetado como \"Uso del lenguaje (gramática y vocabulario)\", pero en realidad formula una pregunta de comprensión de lectura literal (propia de la Parte 5 de Saber Pro). Además, los distractores A y D introducen información completamente ajena al texto (\"credit card\", \"school ID card\"), lo que facilita el descarte mecánico sin requerir una lectura cuidadosa.",
+    "fecha": "2026-12-06T22:17:53"
+  },
+  "26fc28897e": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "El ítem cumple con evaluar comprensión de lectura literal básica en inglés (nivel A1–A2, coherente con la dificultad baja) y la clave A es inequívocamente correcta. Sin embargo, baja de puntuación porque copia textualmente la frase del estímulo (\"get a free helmet pack with every purchase\" → \"received a free helmet pack as part of her purchase\") y todos sus distractores (B, C y D) inventan beneficios completamente ausentes en el texto en lugar de jugar con elementos reales de la situación (como el destinatario de la bicicleta o la vigencia de la oferta), lo que permite acertar por simple reconocimiento visual de palabras.",
+    "fecha": "2026-12-06T22:18:18"
+  },
+  "edca91e566": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "El cálculo matemático es exacto ($+45 - 36 = +9$ unidades sobre $750$ totales, lo que equivale exactamente a $+1,2\\%$), pero el ítem evalúa Formulación y ejecución (operaciones aritméticas de varios pasos con porcentajes ponderados) y no Interpretación y representación, además de superar una dificultad baja. Asimismo, los distractores A ($-534,0\\%$), C ($40,5\\%$) y D ($-58,8\\%$) son numéricamente absurdos frente a variaciones parciales de $+10\\%$ y $-12\\%$, permitiendo deducir la clave B por simple estimación sin realizar una sola operación.",
+    "fecha": "2026-12-06T22:18:50"
+  },
+  "510b6a6502": {
+    "clave": "dudosa",
+    "pertinente": "sí",
+    "calidad": 2,
+    "comentario": "Aunque el ítem apunta a evaluar el uso gramatical de tiempos verbales en inglés, presenta una ambigüedad crítica en sus opciones: tanto A (will go) como B (is going) son perfectamente válidas y naturales en inglés para hablar de un viaje planeado con el marcador temporal \"next summer\" (el presente continuo con valor de futuro es estándar para arreglos o planes). Además, el texto introductorio sobre una clase de eventos pasados resulta innecesariamente largo y desconectado del espacio en blanco, y el formato con el verbo base entre paréntesis —_____ (go)— no corresponde al diseño de las pruebas Saber Pro.",
+    "fecha": "2026-12-06T22:19:30"
+  },
+  "ab1b5a0dcb": {
+    "clave": "dudosa",
+    "pertinente": "sí",
+    "calidad": 2,
+    "comentario": "Aunque el ítem corresponde a la competencia de Formulación y ejecución en nivel medio y la clave C ($7.779.200) coincide con el cálculo encadenado ($8.500.000 \\times 1,04 \\times 0,88$), el enunciado no especifica el orden ni la base sobre la cual se calculan los porcentajes: en contratos reales, aplicar ambos ajustes sobre el presupuesto inicial ($8.500.000 \\times (1 + 0,04 - 0,12) = \\$7.820.000$) es igual de plausible que hacerlo de forma sucesiva. Asimismo, los distractores B ($9.287.587) y D ($9.860.000) superan el presupuesto inicial a pesar de que el descuento (12 %) es tres veces mayor que el aumento (4 %), permitiendo descartarlos sin operar.",
+    "fecha": "2026-12-06T22:19:55"
+  },
+  "7deca9251c": {
+    "clave": "no",
+    "pertinente": "no",
+    "calidad": 1,
+    "comentario": "El ítem tiene un fallo matemático grave en su clave: el estudiante paga $16.000 por dos entradas con 20 % de descuento, por lo que el costo total sin descuento es $20.000 y el precio base de una entrada debe ser $10.000 (valor que ni siquiera aparece en las opciones, pues la clave marcada C de $20.000 omite dividir por dos). Además, el dato \"El precio base de una entrada es $10.500\" es ruido innecesario, los distractores A ($15.980) y B ($16.020) restan y suman 20 pesos de forma absurda, y aunque se disfraza con la afirmación de un estudiante, no exige justificar ni validar procedimientos (Argumentación), sino despejar una ecuación lineal (Formulación y ejecución).",
+    "fecha": "2026-12-06T22:20:22"
+  },
+  "0db1750d0d": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 2,
+    "comentario": "Aunque el cálculo ($200 \\times 15 = 3.000\\text{ kg}$) es correcto y coincide con la dificultad baja declarada, el ítem evalúa Formulación y ejecución (una multiplicación directa) y no Interpretación y representación, además de tener distractores de bajísima calidad psicométrica: 185 kg (restar kilogramos a personas) y 0 kg (la propia explicación del generador admite que ni siquiera sabe de dónde sale \"dividir entre dos valores\" para dar 0) son absurdos evidentes que hacen que la clave D sea trivial de adivinar.",
+    "fecha": "2026-12-06T22:20:47"
+  },
+  "675cad9db9": {
+    "clave": "sí",
+    "pertinente": "sí",
+    "calidad": 3,
+    "comentario": "El ítem evalúa correctamente la competencia de Formulación y ejecución mediante un procedimiento aritmético de dos pasos ($(\\$3.500.000 + \\$1.800.000) \\times 0,25 = \\$1.325.000$) y cuenta con dos distractores bien diseñados basados en errores reales de lectura (C: $\\$875.000$ equivale al 25 % solo de la estructura principal; D: $\\$3.975.000$ equivale al 75 % del total). No obstante, el enunciado presenta una incongruencia conceptual en el contexto (afirma que reparar la estructura principal cuesta $\\$3.500.000$, pero luego dice que su presupuesto es apenas el 25 % del total, es decir, $\\$1.325.000$) y su nivel real corresponde más a dificultad baja que media.",
+    "fecha": "2026-12-06T22:21:09"
+  },
+  "f49a0884bb": {
+    "clave": "sí",
+    "pertinente": "no",
+    "calidad": 3,
+    "comentario": "El cálculo matemático es exacto ($\\frac{45.000 + 30.000}{180.000} \\times 100 = 41,67\\%$), pero el ítem evalúa Formulación y ejecución (cálculo aritmético de una razón porcentual) en dificultad baja y no Interpretación y representación, ya que no hay tablas, gráficas ni transformación de datos que interpretar. Además, la pregunta tiene un error de redacción evidente (\"¿Cuánto porcentual representó...\" en lugar de \"¿Qué porcentaje representó...\"), el dato sobre los frenos es ruido innecesario y el distractor B ($240,00\\%$) se descarta al instante porque supera el $100\\%$ del presupuesto.",
+    "fecha": "2026-12-06T22:21:28"
+  },
+  "031b613980": {
+    "clave": "dudosa",
+    "pertinente": "no",
+    "calidad": 2,
+    "comentario": "El ítem tiene un fallo de precisión matemática en la clave B ($53\\text{ meses}$): como el ahorro mensual es de $\\$1.500.000$, el estudiante requiere $53,33\\text{ meses}$ (es decir, 54 meses completos para alcanzar la meta, ya que en 53 meses le faltarían $\\$500.000$). Además, evalúa Formulación y ejecución (una división directa) y no Argumentación (la afirmación de los \"4 años\" en el enunciado es un distractor narrativo que ni siquiera se pide validar), presenta un error de concordancia en la opción C (\"1 meses\"), y los distractores C y D ($640\\text{ meses}$, más de 53 años) carecen de cualquier plausibilidad.",
+    "fecha": "2026-12-06T22:21:58"
+  }
+}
